@@ -1,0 +1,635 @@
+{
+  "metainformationen_pruefungsbogen": {
+    "Beruf": "Fachübergreifend",
+    "Prüfungstermin": "Winter 2021",
+    "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+    "PruefungsCode": "W21FKWI"
+  },
+  "aufgaben": [
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 1,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Sie prüfen Ihre Entgeltabrechnung für Oktober 2021, die nachstehend auszugsweise abgebildet ist.\n\nEntgeltabrechnung Monat Oktober 2021\n\nBruttoentgelt: 1.900,00 €\n\nVermögenswirksame Leistung Arbeitgeber: 20,00 €\n\nGesamtbrutto 1.920,00 €\n\nSteuern\nLohnsteuer: 174,33 €\n\nKirchensteuer: 15,68 €\n\nArbeitnehmeranteil zur gesetzlichen Sozialversicherung\nRentenversicherung: ?\n\nArbeitslosenversicherung: 28,80 €\n\nKrankenversicherung: 161,28 €\n\nPflegeversicherung: 24,48 €\n\n./. Überweisung vermögenswirksame Leistungen\n40,00 €\nauf Anlagekonto A2541202, Sparkasse Neustadt",
+        "Abbildungstext": "",
+        "Aufgabentext": "Wonach richtet sich unter anderem die Steuerklasse, der Sie angehören?",
+        "Antwortalternativen": [
+          "1. Nach dem Familienstand",
+          "2. Nach dem Alter",
+          "3. Nach der Steueridentifikationsnummer",
+          "4. Nach der Branche",
+          "5. Nach der Dauer der Betriebszugehörigkeit"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 2,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Sie prüfen Ihre Entgeltabrechnung für Oktober 2021, die nachstehend auszugsweise abgebildet ist.\n\nEntgeltabrechnung Monat Oktober 2021\n\nBruttoentgelt: 1.900,00 €\n\nVermögenswirksame Leistung Arbeitgeber: 20,00 €\n\nGesamtbrutto 1.920,00 €\n\nSteuern\nLohnsteuer: 174,33 €\n\nKirchensteuer: 15,68 €\n\nArbeitnehmeranteil zur gesetzlichen Sozialversicherung\nRentenversicherung: ?\n\nArbeitslosenversicherung: 28,80 €\n\nKrankenversicherung: 161,28 €\n\nPflegeversicherung: 24,48 €\n\n./. Überweisung vermögenswirksame Leistungen\n40,00 €\nauf Anlagekonto A2541202, Sparkasse Neustadt",
+        "Abbildungstext": "",
+        "Aufgabentext": "Aus Ihrem Arbeitsverhältnis werden Beiträge zur gesetzlichen Arbeitslosenversicherung fällig. Wer bringt diese Beiträge auf?",
+        "Antwortalternativen": [
+          "1. Nur die Arbeitnehmer",
+          "2. Gewerkschaft und Arbeitnehmer",
+          "3. Bundesagentur für Arbeit und Arbeitnehmer",
+          "4. Arbeitgeber und Arbeitnehmer in unterschiedlicher Höhe",
+          "5. Arbeitgeber und Arbeitnehmer je zur Hälfte"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 3,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Sie prüfen Ihre Entgeltabrechnung für Oktober 2021, die nachstehend auszugsweise abgebildet ist.\n\nEntgeltabrechnung Monat Oktober 2021\n\nBruttoentgelt: 1.900,00 €\n\nVermögenswirksame Leistung Arbeitgeber: 20,00 €\n\nGesamtbrutto 1.920,00 €\n\nSteuern\nLohnsteuer: 174,33 €\n\nKirchensteuer: 15,68 €\n\nArbeitnehmeranteil zur gesetzlichen Sozialversicherung\nRentenversicherung: ?\n\nArbeitslosenversicherung: 28,80 €\n\nKrankenversicherung: 161,28 €\n\nPflegeversicherung: 24,48 €\n\n./. Überweisung vermögenswirksame Leistungen\n40,00 €\nauf Anlagekonto A2541202, Sparkasse Neustadt",
+        "Abbildungstext": "",
+        "Aufgabentext": "Ihnen wird kein Beitrag zur gesetzlichen Unfallversicherung abgezogen.\nPrüfen Sie, ob Sie als Arbeitnehmer/Arbeitnehmerin gesetzlich unfallversichert sind!",
+        "Antwortalternativen": [
+          "1. Ja, Sie sind mit Unterzeichnung des Arbeitsvertrages (27.08.2021) gesetzlich unfallversichert.",
+          "2. Ja, Sie sind mit Beginn des Arbeitsverhältnisses (01.10.2021) gesetzlich unfallversichert.",
+          "3. Nein, Sie müssen selbst einen Vertrag mit dem Träger der gesetzlichen Unfallversicherung abschließen.",
+          "4. Nein, Sie müssen mit dem Arbeitgeber einen Vertrag über eine gesetzliche Unfallversicherung abschließen.",
+          "5. Nein, Sie müssen mit der Krankenkasse einen Vertrag über eine gesetzliche Unfallversicherung abschließen."
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 4,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Sie prüfen Ihre Entgeltabrechnung für Oktober 2021, die nachstehend auszugsweise abgebildet ist.\n\nEntgeltabrechnung Monat Oktober 2021\n\nBruttoentgelt: 1.900,00 €\n\nVermögenswirksame Leistung Arbeitgeber: 20,00 €\n\nGesamtbrutto 1.920,00 €\n\nSteuern\nLohnsteuer: 174,33 €\n\nKirchensteuer: 15,68 €\n\nArbeitnehmeranteil zur gesetzlichen Sozialversicherung\nRentenversicherung: ?\n\nArbeitslosenversicherung: 28,80 €\n\nKrankenversicherung: 161,28 €\n\nPflegeversicherung: 24,48 €\n\n./. Überweisung vermögenswirksame Leistungen\n40,00 €\nauf Anlagekonto A2541202, Sparkasse Neustadt",
+        "Abbildungstext": "",
+        "Aufgabentext": "Von Ihrem „Gesamtbrutto“ werden Ihnen monatlich 9,3 % als Beitrag zur gesetzlichen Rentenversicherung abgezogen.\nErmitteln Sie diesen Beitrag in €!",
+        "Antwortalternativen": []
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 5,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Harry, 16 Jahre alt, ist seit 01.09.2021 Auszubildender der Hotel Saalestrand GmbH. Harry liest am schwarzen Brett folgende Mitteilung:\n\nAm 10.12.2021 von 16:00 bis 19:00 Uhr findet die nächste\n\nBetriebsversammlung\n\nder Hotel Saalestrand GmbH statt.\n\nOrt: Personalkantine\n\nTagesordnung\n\nPunkt 1 Tätigkeitsbericht des Betriebsrates\n\nPunkt 2 Regelungen zum Homeoffice für Verwaltungsmitarbeiter\n\nPunkt 3 Neuregelung der betrieblichen Altersversorgung\n\nPunkt 4 Renovierung der Aufenthaltsräume",
+        "Abbildungstext": "",
+        "Aufgabentext": "Harry möchte sich über diese Versammlung informieren. In welchem Gesetz muss er nachschlagen?",
+        "Antwortalternativen": [
+          "1. Im Bürgerlichen Gesetzbuch",
+          "2. Im Berufsbildungsgesetz",
+          "3. Im Tarifvertragsgesetz",
+          "4. Im Betriebsverfassungsgesetz",
+          "5. Im Arbeitsschutzgesetz"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 6,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Harry, 16 Jahre alt, ist seit 01.09.2021 Auszubildender der Hotel Saalestrand GmbH. Harry liest am schwarzen Brett folgende Mitteilung:\n\nAm 10.12.2021 von 16:00 bis 19:00 Uhr findet die nächste\n\nBetriebsversammlung\n\nder Hotel Saalestrand GmbH statt.\n\nOrt: Personalkantine\n\nTagesordnung\n\nPunkt 1 Tätigkeitsbericht des Betriebsrates\n\nPunkt 2 Regelungen zum Homeoffice für Verwaltungsmitarbeiter\n\nPunkt 3 Neuregelung der betrieblichen Altersversorgung\n\nPunkt 4 Renovierung der Aufenthaltsräume",
+        "Abbildungstext": "",
+        "Aufgabentext": "Darf Harry an dieser Versammlung teilnehmen?",
+        "Antwortalternativen": [
+          "1. Ja, wenn er die dadurch ausgefallene Arbeitszeit in den nächsten Tagen nachholt",
+          "2. Ja, weil alle Arbeiter, Angestellten und Auszubildenden teilnehmen dürfen",
+          "3. Nein, weil er noch nicht volljährig ist",
+          "4. Nein, weil er noch nicht lange genug im Hotel Saalestrand beschäftigt ist",
+          "5. Nein, weil die Tagesordnung keine Themen enthält, die Harry betreffen"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 7,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Harry, 16 Jahre alt, ist seit 01.09.2021 Auszubildender der Hotel Saalestrand GmbH. Harry liest am schwarzen Brett folgende Mitteilung:\n\nAm 10.12.2021 von 16:00 bis 19:00 Uhr findet die nächste\n\nBetriebsversammlung\n\nder Hotel Saalestrand GmbH statt.\n\nOrt: Personalkantine\n\nTagesordnung\n\nPunkt 1 Tätigkeitsbericht des Betriebsrates\n\nPunkt 2 Regelungen zum Homeoffice für Verwaltungsmitarbeiter\n\nPunkt 3 Neuregelung der betrieblichen Altersversorgung\n\nPunkt 4 Renovierung der Aufenthaltsräume",
+        "Abbildungstext": "",
+        "Aufgabentext": "Der Betriebsrat hat verschiedene Rechte gegenüber dem Arbeitgeber.\nPrüfen Sie, in welchem Fall der Betriebsrat ein Mitbestimmungsrecht hat!",
+        "Antwortalternativen": [
+          "1. Der Arbeitgeber möchte während der Weihnachtssaison die tägliche Arbeitszeit von 8 auf 10 Stunden ändern.",
+          "2. Eine neue Mitarbeiterin kündigt innerhalb der Probezeit fristgerecht, um eine besser bezahlte Stelle anzutreten.",
+          "3. Der gesetzliche Mindeststundenlohn wird vom Bundestag erhöht.",
+          "4. Ein Auszubildender hat die Abschlussprüfung nicht bestanden und verlangt vom Arbeitgeber die Verlängerung des Ausbildungsverhältnisses.",
+          "5. Eine Auszubildende hat die Abschlussprüfung bestanden und möchte zu einem anderen Arbeitgeber wechseln."
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 8,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Lena Becker, geboren am 18.07.2004, begann am 01.09.2021 eine 2-jährige Berufsausbildung zur Fachkraft im Gastgewerbe bei der Hotel\nSaalestrand GmbH.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Im Vertrag ist eine Probezeit von 3 Monaten eingetragen. In welcher Rechtsgrundlage ist die Dauer dieser Probezeit geregelt?",
+        "Antwortalternativen": [
+          "1. Im Jugendschutzgesetz",
+          "2. Im Jugendarbeitsschutzgesetz",
+          "3. In der Verordnung über die Berufsausbildung (Ausbildungsordnung)",
+          "4. Im Arbeitszeitgesetz",
+          "5. Im Berufsbildungsgesetz"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 9,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Lena Becker, geboren am 18.07.2004, begann am 01.09.2021 eine 2-jährige Berufsausbildung zur Fachkraft im Gastgewerbe bei der Hotel\nSaalestrand GmbH.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Frau Becker wird nach Tarif bezahlt. Im Tarifvertrag ist Folgendes geregelt:\n\nAusbildungsvergütung\n\n|Col1|Ab 01.01.2020|Ab 01.09.2022|\n|---|---|---|\n|1. Ausbildungsjahr|700 €|720 €|\n|2. Ausbildungsjahr|800 €|830 €|\n\n\n\nStellen Sie fest, wie viel € die monatliche Ausbildungsvergütung für Frau Becker im 1. bzw. im 2. Ausbildungsjahr beträgt!\nTragen Sie die Beträge in die Kästchen auf dem Lösungsbogen ein!",
+        "Antwortalternativen": []
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 10,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Lena Becker, geboren am 18.07.2004, begann am 01.09.2021 eine 2-jährige Berufsausbildung zur Fachkraft im Gastgewerbe bei der Hotel\nSaalestrand GmbH.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Von welchen 2 Parteien wurde der Tarifvertrag (siehe 9. Aufgabe!) abgeschlossen?",
+        "Antwortalternativen": [
+          "1. Bundesagentur für Arbeit",
+          "2. Industrie- und Handelskammer",
+          "3. Arbeitgeberverband",
+          "4. Bundesminister für Arbeit und Soziales",
+          "5. Jugend- und Auszubildendenvertretung",
+          "6. Gewerkschaft"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 11,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Lena Becker, geboren am 18.07.2004, begann am 01.09.2021 eine 2-jährige Berufsausbildung zur Fachkraft im Gastgewerbe bei der Hotel\nSaalestrand GmbH.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Welche Unterlage musste Lena Becker vor Beginn der Berufsausbildung in der Hotel Saalestrand GmbH zwingend vorlegen?",
+        "Antwortalternativen": [
+          "1. Das letzte Schulzeugnis",
+          "2. Die Geburtsurkunde",
+          "3. Die Teilnahmebestätigung über ein Praktikum",
+          "4. Die notariell beglaubigte Kopie des Personalausweises",
+          "5. Den Nachweis über die ärztliche Erstuntersuchung nach dem Jugendarbeitsschutzgesetz"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 12,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Lena Becker, geboren am 18.07.2004, begann am 01.09.2021 eine 2-jährige Berufsausbildung zur Fachkraft im Gastgewerbe bei der Hotel\nSaalestrand GmbH.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Zu Beginn der Ausbildung informiert der Personalleiter die neue Auszubildende Lena Becker u. a. über ihre Sorgfaltspflicht.\nWas beinhaltet die Sorgfaltspflicht?",
+        "Antwortalternativen": [
+          "1. Lena Becker muss immer ordentlich gekleidet sein.",
+          "2. Lena Becker muss die Anweisungen der anderen Mitarbeiter ausführen.",
+          "3. Lena Becker muss freundlich zu ihren Kollegen sein.",
+          "4. Lena Becker muss das Geschäftseigentum pfleglich behandeln.",
+          "5. Lena Becker muss bei Bedarf unbezahlte Überstunden machen."
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 13,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Lena Becker, geboren am 18.07.2004, begann am 01.09.2021 eine 2-jährige Berufsausbildung zur Fachkraft im Gastgewerbe bei der Hotel\nSaalestrand GmbH.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Frau Becker hat am Donnerstag, den 25.11.2021, Berufsschulunterricht von 07:45 bis 16:00 Uhr.\nUm wie viel Uhr darf Frau Becker am darauf folgenden Freitag frühestens mit der Arbeit im Betrieb beginnen?",
+        "Antwortalternativen": [
+          "1. Um 04:00 Uhr",
+          "2. Um 05:00 Uhr",
+          "3. Um 06:00 Uhr",
+          "4. Um 07:00 Uhr",
+          "5. Um 08:00 Uhr"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 14,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Lena Becker, geboren am 18.07.2004, begann am 01.09.2021 eine 2-jährige Berufsausbildung zur Fachkraft im Gastgewerbe bei der Hotel\nSaalestrand GmbH.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Lena Becker hat beim Abräumen eines Gästetisches versehentlich ein Tablett mit Weingläsern fallen gelassen. Alle Gläser sind zerbrochen.\nWer muss für den entstandenen Schaden aufkommen?",
+        "Antwortalternativen": [
+          "1. Lena Becker",
+          "2. Lena Becker, aber nur, wenn Schadensersatzansprüche im Berufsausbildungsvertrag festgelegt wurden",
+          "3. Die private allgemeine Haftpflichtversicherung von Lena Becker",
+          "4. Die Hotel Saalestrand GmbH",
+          "5. Die Haftpflichtversicherung der Hotel Saalestrand GmbH"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 15,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Lena Becker, geboren am 18.07.2004, begann am 01.09.2021 eine 2-jährige Berufsausbildung zur Fachkraft im Gastgewerbe bei der Hotel\nSaalestrand GmbH.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Frau Becker stolpert während der Arbeit über ein Kabel und verletzt sich am Knie. Ein Fremdverschulden liegt nicht vor.\nFrau Becker legt dem Arbeitgeber eine Arbeitsunfähigkeitsbescheinigung über 5 Arbeitstage vor.\nWas muss der Arbeitgeber daraufhin unternehmen?",
+        "Antwortalternativen": [
+          "1. Er muss den Unfall dem Technischen Überwachungsverein (TÜV) melden.",
+          "2. Er muss den Unfall der Berufsgenossenschaft melden.",
+          "3. Er muss den Unfall dem Ordnungsamt melden.",
+          "4. Er muss Frau Becker Verletztengeld zahlen.",
+          "5. Er muss Frau Becker Schadensersatz zahlen."
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 16,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Lena Becker, geboren am 18.07.2004, begann am 01.09.2021 eine 2-jährige Berufsausbildung zur Fachkraft im Gastgewerbe bei der Hotel\nSaalestrand GmbH.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Frau Becker muss Tätigkeiten verrichten, die nach ihrer Meinung im betrieblichen Ausbildungsplan nicht vorgesehen sind.\nSie möchte sich an die für die betriebliche Ausbildung zuständige Stelle wenden. Benennen Sie diese zuständige Stelle!",
+        "Antwortalternativen": [
+          "1. Berufsgenossenschaft",
+          "2. Industrie- und Handelskammer",
+          "3. Gewerbeaufsichtsbehörde",
+          "4. Berufsberatung",
+          "5. Gesundheitsamt"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 17,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "",
+        "Abbildungstext": "",
+        "Aufgabentext": "Anton Hübner hat seine Ausbildung im Hotel Saalestrand als Fachkraft im Gastgewerbe erfolgreich abgeschlossen.\nEr möchte anschließend noch den Beruf des Restaurantfachmanns erlernen.\nMit welcher Ausbildungsdauer ist der neue Berufsausbildungsvertrag zum Restaurantfachmann aufgrund der Vorbildung grundsätzlich\nabzuschließen? Geben Sie die Anzahl der Monate an!",
+        "Antwortalternativen": []
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 18,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "",
+        "Abbildungstext": "",
+        "Aufgabentext": "Mehrere Bekannte von Ihnen setzen ihre berufliche Laufbahn unterschiedlich fort.\nBei welcher Maßnahme handelt es sich um eine Umschulung?",
+        "Antwortalternativen": [
+          "1. Eine Frisörin macht auf Grund einer Allergie eine zweite Berufsausbildung als Kauffrau für Büromanagement.",
+          "2. Eine Floristin besucht die Meisterschule.",
+          "3. Ein angehender Koch bricht seine Ausbildung ab und beginnt eine Berufsausbildung zum Restaurantfachmann.",
+          "4. Eine Hotelfachfrau besucht ein Schulungsangebot zum Thema Wein.",
+          "5. Eine Auszubildende setzt die Ausbildung in einem anderen Betrieb und in einer anderen Berufsschule fort."
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 19,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "",
+        "Abbildungstext": "",
+        "Aufgabentext": "In Ihrem Betrieb wird Toilettenpapier verwendet mit dem abgebildeten Zeichen auf der Verpackung.\nWie unterstützt dieses Toilettenpapier den Umweltschutz?",
+        "Antwortalternativen": [
+          "1. Reduzierung des Toilettenpapier-Verbrauchs im Betrieb",
+          "2. Einsparung von Energie im Betrieb",
+          "3. Einsparung von Rohstoffen",
+          "4. Reduzierung der Kosten für Toilettenpapier",
+          "5. Bessere Qualität des Toilettenpapiers"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 20,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Ihre Kollegin Silvia Stör, 34 Jahre alt, ist seit 01.01.2016 im Hotel Saalestrand als Hotelfachfrau beschäftigt. Frau Stör möchte sich beruflich\nverändern.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Frau Stör möchte Einsicht in ihre Personalakte nehmen. Welches Recht hat sie in diesem Zusammenhang?",
+        "Antwortalternativen": [
+          "1. Einsicht erhält Frau Stör nur nach vorheriger Abstimmung mit ihrem Vorgesetzten.",
+          "2. Einsicht darf nur der Betriebsrat nehmen. Dieser kann die gewünschte Information an Frau Stör weiterleiten.",
+          "3. Frau Stör darf nur in Anwesenheit des Betriebsrats Einsicht in die Personalakte nehmen.",
+          "4. Frau Stör hat nur bei besonderen Vorkommnissen einen Anspruch auf Einsicht in die Personalakte (z. B. bei Entgelterhöhungen).",
+          "5. Nach vorheriger Terminabsprache kann Frau Stör in den Räumen der Personalabteilung Einsicht in ihre Personalakte nehmen."
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 21,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Ihre Kollegin Silvia Stör, 34 Jahre alt, ist seit 01.01.2016 im Hotel Saalestrand als Hotelfachfrau beschäftigt. Frau Stör möchte sich beruflich\nverändern.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Frau Stör kündigt das Arbeitsverhältnis mit dem Hotel Saalestrand, weil sie zum 01.02.2022 eine attraktive Stelle in einer Restaurantkette antreten\nmöchte. An welchem Tag muss die Kündigung dem Hotel Saalestrand spätestens vorliegen (siehe abgebildeten Gesetzesauszug!)?",
+        "Antwortalternativen": [
+          "1. Am 15.12.2021",
+          "2. Am 31.12.2021",
+          "3. Am 01.01.2022",
+          "4. Am 03.01.2022",
+          "5. Am 15.01.2022\n\nBürgerliches Gesetzbuch (BGB)\n\n§ 622 Kündigungsfristen bei Arbeitsverhältnissen\n(1) Das Arbeitsverhältnis eines Arbeiters oder eines Angestellten (Arbeitnehmers) kann mit einer Frist von vier Wochen zum Fünfzehnten\noder zum Ende eines Kalendermonats gekündigt werden.\n(2) Für eine Kündigung durch den Arbeitgeber beträgt die Kündigungsfrist, wenn das Arbeitsverhältnis in dem Betrieb oder Unternehmen",
+          "1. zwei Jahre bestanden hat, einen Monat zum Ende eines Kalendermonats,",
+          "2. fünf Jahre bestanden hat, zwei Monate zum Ende eines Kalendermonats,\n…"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 22,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Ihre Kollegin Silvia Stör, 34 Jahre alt, ist seit 01.01.2016 im Hotel Saalestrand als Hotelfachfrau beschäftigt. Frau Stör möchte sich beruflich\nverändern.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Frau Stör ist mit dem Zeugnis, das sie vom Hotel Saalestrand erhalten hat, nicht einverstanden. Sie möchte daher vor Gericht gehen.\nBestimmen Sie das zuständige Gericht!",
+        "Antwortalternativen": [
+          "1. Arbeitsgericht",
+          "2. Sozialgericht",
+          "3. Amtsgericht",
+          "4. Landgericht",
+          "5. Finanzgericht"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 23,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Ihr Kollege Erik Frey hat sich nach abgeschlossener Berufsausbildung selbstständig gemacht und sein eigenes Café eröffnet.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Im Café werden Speisen und Getränke angeboten. Zum Schutz der Verbraucher wurden verschiedene Maßnahmen gesetzlich vorgeschrieben.\nPrüfen Sie, in welchem Fall im Café gegen eine dieser Maßnahmen verstoßen wird!",
+        "Antwortalternativen": [
+          "1. An Sonn- und Feiertagen ist das Café geschlossen.",
+          "2. Es werden nur alkoholfreie Getränke angeboten.",
+          "3. Für 32 Sitzplätze stehen nur 28 Speisen- und Getränkekarten zur Verfügung.",
+          "4. Im Preisaushang vor dem Eingang sind nur die Getränke aufgeführt.",
+          "5. Nur die Speisen werden auch „to go“ angeboten."
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 24,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Ihr Kollege Erik Frey hat sich nach abgeschlossener Berufsausbildung selbstständig gemacht und sein eigenes Café eröffnet.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Frau Redlich ist Stammgast im Café. Sie möchte dort verschiedene Kuchen für ihren Geburtstag bestellen. Bringen Sie die folgenden Schritte in die\nrichtige Reihenfolge, indem Sie die Ziffern 1 bis 7 in die Kästchen neben den Schritten eintragen (Beginnen Sie mit: „Anfrage von Frau Redlich\nnach Kuchen für ihren Geburtstag“)!! Übertragen Sie anschließend Ihre senkrecht angeordneten Lösungsziffern in dieser Reihenfolge von links nach\nrechts in den Lösungsbogen!\n\nBestellung der Zutaten beim Großhändler\n\nHerstellen der Kuchen\n\nUnterbreiten eines Angebotes an Frau Redlich\n\nAnfrage von Frau Redlich nach Kuchen für ihren Geburtstag\n\nLieferung der bestellten Zutaten\n\nBestellung der Kuchen durch Frau Redlich\n\nNachschauen im Terminkalender, ob noch Kapazitäten frei sind",
+        "Antwortalternativen": []
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 25,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Ihr Kollege Erik Frey hat sich nach abgeschlossener Berufsausbildung selbstständig gemacht und sein eigenes Café eröffnet.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Herr Frey kauft Lebensmittel und Getränke aus verschiedenen Ländern ein. In welchem Land ist der Euro nicht das gesetzliche Zahlungsmittel?",
+        "Antwortalternativen": [
+          "1. In Belgien 2. In Frankreich 3. In der Schweiz 4. In Österreich 5. In den Niederlanden"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 26,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Ihr Kollege Erik Frey hat sich nach abgeschlossener Berufsausbildung selbstständig gemacht und sein eigenes Café eröffnet.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Am Ende des 1. Geschäftsjahres liegen Herrn Frey folgende Zahlen vor:\n\nBeträge (netto)\nUmsatzerlöse Speisen 180.860,00 €\nUmsatzerlöse Getränke 125.030,00 €\nMaterialkosten 98.500,00 €\nPersonalkosten 72.000,00 €\nSonstige Kosten 96.300,00 €\n\nErmitteln Sie, wie viel € Gewinn im 1. Geschäftsjahr erzielt wurden!",
+        "Antwortalternativen": []
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 27,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Anna Blum hat nach ihrer Ausbildung vier Jahre in ihrem Beruf gearbeitet. Jetzt erwartet Frau Blum ihr erstes Kind. Sie macht sich Gedanken, wie\nsie Kind und Beruf in Einklang bringen könnte.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Bringen Sie die folgenden Schritte in die richtige Reihenfolge, indem Sie die Ziffern 1 bis 7 in die Kästchen neben den Schritten eintragen\n(Beginnen Sie mit: „Information des Arbeitgebers über die Schwangerschaft“ !)! Übertragen Sie anschließend Ihre senkrecht angeordneten\nLösungsziffern in dieser Reihenfolge von links nach rechts in den Lösungsbogen!\n\nBeantragen von Elternzeit und Elterngeld durch Frau Blum\n\nInformation des Arbeitgebers über die Schwangerschaft\n\nNach drei Jahren Wiedereinstieg in den Beruf als Vollzeitkraft\n\nBeginn des 8-wöchigen Mutterschutzes\n\nInanspruchnahme der 6-wöchigen Mutterschutzfrist\n\nNach 12 Monaten Beginn von Teilzeitarbeit von Frau Blum während der Elternzeit\n\nGeburt des Kindes",
+        "Antwortalternativen": []
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 28,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Anna Blum hat nach ihrer Ausbildung vier Jahre in ihrem Beruf gearbeitet. Jetzt erwartet Frau Blum ihr erstes Kind. Sie macht sich Gedanken, wie\nsie Kind und Beruf in Einklang bringen könnte.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Frau Blum nimmt verschiedene Rechtsgeschäfte vor. Prüfen Sie, in welchem Fall es sich um ein einseitiges Rechtsgeschäft handelt!",
+        "Antwortalternativen": [
+          "1. Frau Blum kündigt ihre Mitgliedschaft im Fitness-Studio fristgerecht.",
+          "2. Frau Blum leiht sich von einer Freundin ein Buch für 14 Tage aus.",
+          "3. Frau Blum schließt einen Kaufvertrag über Babybekleidung ab.",
+          "4. Frau Blum nimmt einen Kleinkredit mit festen Ratenzahlungen bei ihrer Hausbank auf.",
+          "5. Frau Blum bestellt eine Wickelkommode aufgrund eines verbindlichen Angebotes."
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 29,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Anna Blum hat nach ihrer Ausbildung vier Jahre in ihrem Beruf gearbeitet. Jetzt erwartet Frau Blum ihr erstes Kind. Sie macht sich Gedanken, wie\nsie Kind und Beruf in Einklang bringen könnte.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Frau Blum reklamiert berechtigterweise einen defekten Kinderwagen, den sie vor sieben Monaten neu in einem Fachgeschäft gekauft hat.\nWelches Recht kann Frau Blum gegenüber dem Verkäufer vorrangig geltend machen?",
+        "Antwortalternativen": [
+          "1. Sie kann nur auf Kulanz hoffen, da die Gewährleistungsfrist abgelaufen ist.",
+          "2. Sie hat das Recht auf Erstattung des Kaufpreises.",
+          "3. Sie hat das Recht auf Nacherfüllung in Form von Reparatur oder Neulieferung.",
+          "4. Sie hat das Recht auf Schadensersatz.",
+          "5. Sie kann nur innerhalb von sechs Monaten nach Kauf vorrangige Rechte geltend machen."
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2021",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 30,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "",
+        "Abbildungstext": "",
+        "Aufgabentext": "Der Auszubildende Timo Lange wird in drei Monaten 18 Jahre alt.\nTimo will heute ein Elektrogerät für 849,00 € kaufen und in drei Raten bezahlen.\nEntscheiden und begründen Sie, ob der Händler die Ware zu diesen Konditionen verkaufen darf!",
+        "Antwortalternativen": [
+          "1. Nein, weil Timo noch nicht rechtsfähig ist.",
+          "2. Nein, weil Timo minderjährig ist.",
+          "3. Ja, wenn Timo die Raten von seiner Ausbildungsvergütung abbezahlt.",
+          "4. Ja, wenn die Ausbildungsvergütung höher als 849,00 € ist.",
+          "5. Ja, weil Timo vor Fälligkeit der letzten Rate 18 Jahre alt wird.\n\nPRÜFUNGSZEIT – NICHT BESTANDTEIL DER PRÜFUNG!\nWie beurteilen Sie nach der Bearbeitung der Aufgaben die zur Verfügung stehende Prüfungszeit?",
+          "1. Sie hätte kürzer sein können.",
+          "2. Sie war angemessen."
+        ]
+      }
+    }
+  ]
+}

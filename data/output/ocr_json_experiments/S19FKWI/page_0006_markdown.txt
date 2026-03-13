@@ -1,0 +1,143 @@
+sub_title[[45, 68, 303, 85]]
+## Situation zur 22. bis 24. Aufgabe 
+
+text[[45, 85, 944, 113]]
+Frau Körner ist seit 01.01.2019 in der Hotel GmbH beschäftigt. Am 16.04.2019 wurde sie 18 Jahre alt. Im Mai 2019 wird in dem Betrieb ein neuer Betriebsrat gewählt. Frau Körner informiert sich über die Betriebsratswahl und liest Folgendes im Gesetz: 
+
+text[[58, 117, 504, 133]]
+Erster Abschnitt. Zusammensetzung und Wahl des Betriebsrats 
+
+text[[58, 146, 787, 162]]
+§ 7 Wahlberechtigung. Wahlberechtigt sind alle Arbeitnehmer des Betriebs, die das 18. Lebensjahr vollendet haben. 
+
+text[[58, 174, 750, 204]]
+§ 8 Wählbarkeit. (1) Wählbar sind alle Wahlberechtigten, die sechs Monate dem Betrieb angehören oder als in Heimarbeit Beschäftigte in der Hauptsache für den Betrieb gearbeitet haben. (....) 
+
+sub_title[[45, 225, 144, 240]]
+## 22. Aufgabe 
+
+text[[45, 242, 316, 257]]
+Aus welchem Gesetz stammt dieser Auszug? 
+
+text[[50, 258, 250, 273]]
+1. Aus dem Handelsgesetzbuch 
+
+text[[50, 272, 285, 287]]
+2. Aus dem Bürgerlichen Gesetzbuch 
+
+text[[50, 286, 254, 301]]
+3. Aus dem Berufsbildungsgesetz 
+
+text[[50, 300, 250, 315]]
+4. Aus dem Tarifvertragsgesetz 
+
+text[[50, 314, 293, 329]]
+5. Aus dem Betriebsverfassungsgesetz 
+
+sub_title[[45, 345, 144, 361]]
+## 23. Aufgabe 
+
+text[[45, 363, 440, 378]]
+Darf Frau Körner bei der Betriebsratswahl ihre Stimme abgeben? 
+
+text[[50, 379, 220, 394]]
+1. Ja, weil sie volljährig ist 
+
+text[[50, 393, 360, 408]]
+2. Ja, aber nur, wenn sie Gewerkschaftsmitglied ist 
+
+text[[50, 407, 401, 422]]
+3. Ja, wenn die Geschäftsleitung damit einverstanden ist 
+
+text[[50, 421, 425, 436]]
+4. Nein, weil sie zu Beginn des Jahres noch minderjährig war 
+
+text[[50, 435, 481, 451]]
+5. Nein, weil sie noch nicht lange genug in dem Betrieb beschäftigt ist 
+
+sub_title[[45, 466, 144, 482]]
+## 24. Aufgabe 
+
+text[[45, 484, 568, 499]]
+Prüfen Sie, in welchem Fall der Betriebsrat ein gesetzliches Mitbestimmungsrecht hat! 
+
+text[[50, 500, 504, 515]]
+1. Die Geschäftsleitung plant, den Fuhrpark auf Elektroautos umzustellen. 
+
+text[[50, 514, 515, 529]]
+2. Das Unternehmen plant, die Stelle des Geschäftsführers neu zu besetzen. 
+
+text[[50, 528, 612, 544]]
+3. Die Geschäftsleitung plant, eine neue Arbeitszeitregelung für die Mitarbeiter einzuführen. 
+
+text[[50, 543, 568, 558]]
+4. Die Geschäftsleitung plant, im Juni ein Sommerfest für Stammgäste durchzuführen. 
+
+text[[50, 557, 592, 573]]
+5. Die Geschäftsleitung plant, für das kommende Jahr eine Umsatzsteigerung zu erzielen. 
+
+sub_title[[45, 586, 310, 602]]
+## Situation zur 25. und 26. Aufgabe 
+
+text[[45, 602, 627, 618]]
+Sie wurden vom Arbeitgeber beauftragt, für den Pausenraum eine Espressomaschine zu kaufen. 
+
+sub_title[[45, 631, 144, 647]]
+## 25. Aufgabe 
+
+text[[45, 648, 625, 675]]
+Bei Inbetriebnahme der neuen Espressomaschine stellen Sie fest, dass das Mahlwerk defekt ist. Welche 2 vorrangigen Rechte stehen dem Käufer bei dieser mangelhaften Lieferung zu? 
+
+text[[50, 676, 460, 691]]
+1. Recht auf Schadenersatz und Ersatz vergeblicher Aufwendungen 
+
+text[[50, 690, 357, 706]]
+2. Recht auf Beseitigung des Mangels (Reparatur) 
+
+text[[50, 705, 299, 720]]
+3. Recht auf Minderung des Kaufpreises 
+
+text[[50, 719, 212, 735]]
+4. Recht auf Neu­lieferung 
+
+text[[50, 734, 288, 749]]
+5. Recht auf Rücktritt vom Kaufvertrag 
+
+text[[50, 748, 220, 763]]
+6. Recht auf Verzugszinsen 
+
+sub_title[[45, 778, 144, 794]]
+## 26. Aufgabe 
+
+text[[45, 796, 440, 811]]
+Sie benötigen Kaffeebohnen für die neue Espressomaschine. 
+
+text[[45, 810, 460, 825]]
+Sie sehen am Regal eines Supermarktes das abgebildete Preisschild. 
+
+text[[45, 835, 401, 863]]
+Stellen Sie fest, warum diese Preisauszeichnung gegen die Preisangabenverordnung verstößt! 
+
+text[[50, 863, 212, 878]]
+1. Die Umsatzsteuer fehlt. 
+
+text[[50, 877, 275, 892]]
+2. Die Angabe der Inhaltsstoffe fehlt. 
+
+text[[50, 891, 414, 907]]
+3. Die unverbindliche Preisempfehlung des Herstellers fehlt. 
+
+text[[50, 906, 370, 921]]
+4. Die Angabe des Preises für 1 kg oder 100 g fehlt. 
+
+text[[50, 920, 296, 935]]
+5. Das Mindesthaltbarkeitsdatum fehlt. 
+
+sub_title[[680, 802, 852, 820]]
+## Espressobohnen 
+
+text[[600, 824, 936, 875]]
+100 % Arabica-Bohnen, vakuumiert verpackt
+Preis je Packung: 7,49 €
+Packungsinhalt: 500 g
+Herkunftsland: Äthiopien

@@ -1,0 +1,140 @@
+sub_title[[45, 67, 303, 83]]
+## Situation zur 26. bis 28. Aufgabe 
+
+text[[45, 83, 771, 99]]
+Frau Herzog, 24 Jahre alt, wird in eine andere Wohnung umziehen und möchte sich eine neue Waschmaschine kaufen. 
+
+sub_title[[45, 111, 144, 127]]
+## 26. Aufgabe 
+
+text[[45, 129, 475, 144]]
+Welche Eigenschaft der Waschmaschine trägt zum Umweltschutz bei? 
+
+text[[50, 145, 220, 159]]
+1. Höhenverstellbarkeit 
+
+text[[50, 159, 216, 174]]
+2. Gewährleistung 2 Jahre 
+
+text[[50, 174, 180, 188]]
+3. Modernes Design 
+
+text[[50, 188, 275, 203]]
+4. Energieeffizienzklasse (EU) A+++ 
+
+text[[50, 203, 212, 217]]
+5. 4 Farben zur Auswahl 
+
+sub_title[[45, 233, 144, 249]]
+## 27. Aufgabe 
+
+text[[45, 251, 800, 266]]
+Die neue Waschmaschine wird geliefert. Als Frau Herzog nach einer Woche damit waschen möchte, funktioniert diese nicht. 
+
+text[[45, 265, 280, 279]]
+Frau Herzog reklamiert beim Händler. 
+
+text[[45, 278, 336, 293]]
+Welche 2 vorrangigen Rechte hat Frau Herzog? 
+
+text[[50, 293, 300, 308]]
+1. Recht auf Nachlass auf den Kaufpreis. 
+
+text[[50, 307, 366, 322]]
+2. Recht auf Lieferung einer neuen Waschmaschine 
+
+text[[50, 321, 225, 335]]
+3. Recht auf Schadenersatz 
+
+text[[50, 335, 357, 350]]
+4. Recht auf Beseitigung des Mangels (Reparatur) 
+
+text[[50, 350, 290, 364]]
+5. Recht auf Rücktritt vom Kaufvertrag 
+
+text[[50, 364, 295, 378]]
+6. Recht auf ein hochwertigeres Modell 
+
+sub_title[[45, 394, 144, 410]]
+## 28. Aufgabe 
+
+text[[45, 412, 567, 427]]
+Frau Herzog tätigt im Zusammenhang mit dem Umzug verschiedene Rechtsgeschäfte. 
+
+text[[45, 426, 500, 440]]
+Stellen Sie fest, in welchem Fall sie ein einseitiges Rechtsgeschäft tätigt! 
+
+text[[50, 440, 450, 455]]
+1. Sie kündigt den Mietvertrag für ihre alte Wohnung fristgerecht. 
+
+text[[50, 455, 383, 469]]
+2. Ihr Bruder leiht ihr sein großes Auto für den Umzug. 
+
+text[[50, 469, 450, 484]]
+3. Ihre Eltern verwahren einige ihrer Möbelstücke in ihrer Garage. 
+
+text[[50, 483, 390, 498]]
+4. Sie kauft dem Vorbesitzer die Kücheneinrichtung ab. 
+
+text[[50, 497, 575, 512]]
+5. Sie mietet von einem Baumarkt eine Schlagbohrmaschine, um Regale anzubringen. 
+
+sub_title[[45, 527, 144, 543]]
+## 29. Aufgabe 
+
+text[[45, 545, 533, 571]]
+Der Staat hat verschiedene Maßnahmen ergriffen, um Verbraucher zu schützen. Prüfen Sie, welche Maßnahme nicht dem Verbraucherschutz dient! 
+
+text[[50, 572, 420, 587]]
+1. Preisangabe pro Einheit im Einzelhandel, z. B. € pro 100 g 
+
+text[[50, 587, 530, 602]]
+2. Angabe von Endpreisen (inkl. gesetzlicher Umsatzsteuer) im Getränkemarkt 
+
+text[[50, 602, 320, 616]]
+3. Erhöhung des gesetzlichen Mindestlohns 
+
+text[[50, 616, 512, 631]]
+4. 2-jährige Gewährleistung des Herstellers auf eine elektrische Zahnbürste 
+
+text[[50, 630, 490, 645]]
+5. 14-tägige Widerrufsfrist bei im Internet geschlossenen Kaufverträgen 
+
+sub_title[[45, 660, 144, 676]]
+## 30. Aufgabe 
+
+text[[45, 678, 268, 692]]
+Sie gehen im Supermarkt einkaufen. 
+
+text[[45, 691, 567, 706]]
+Für welchen Artikel muss auf der Rechnung 7 % Umsatzsteuer ausgewiesen werden? 
+
+text[[50, 707, 213, 721]]
+1. Für das Toilettenpapier 
+
+text[[50, 721, 220, 736]]
+2. Für das Reinigungsmittel 
+
+text[[50, 736, 180, 750]]
+3. Für die Erdbeeren 
+
+text[[50, 750, 180, 764]]
+4. Für die Teelichter 
+
+text[[50, 764, 176, 779]]
+5. Für die Teekanne 
+
+sub_title[[45, 878, 424, 893]]
+## PRÜFUNGSZEIT – NICHT BESTANDTEIL DER PRÜFUNG! 
+
+text[[45, 896, 638, 911]]
+Wie beurteilen Sie nach der Bearbeitung der Aufgaben die zur Verfügung stehende Prüfungszeit? 
+
+text[[50, 911, 247, 926]]
+1. Sie hätte kürzer sein können. 
+
+text[[50, 926, 200, 940]]
+2. Sie war angemessen. 
+
+text[[50, 940, 247, 955]]
+3. Sie hätte länger sein müssen.

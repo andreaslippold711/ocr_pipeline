@@ -1,0 +1,76 @@
+sub_title[[46, 67, 304, 84]]
+Situation zur 18. bis 22. Aufgabe 
+
+text[[46, 83, 949, 112]]
+Der 16-jährige Georg Groß hat am 01.02.2020 eine Berufsausbildung in der Hotel Mayer GmbH begonnen. Seine monatliche Ausbildungsvergütung beträgt 750,00 € brutto. Herr Groß erhält für Februar 2020 die auszugsweise abgebildete Entgeltabrechnung: 
+
+table[[65, 116, 592, 333]]
+<table>Ausbildungsvergütung750,00 €AG-Leistungen Vermögensbildung13,00 €* Gesamtbrutto763,00 €* Steuerbrutto763,00 €* SV-Brutto763,00 €Lohnsteuer0,00 €Kirchensteuer0,00 €SolZ0,00 €AV-Arbeitnehmeranteil9,16 €RV-Arbeitnehmeranteil70,96 €KV-Arbeitnehmeranteil59,13 €PV-Arbeitnehmeranteil11,64 €Gesamtnetto612,11 €Vermögenswirksame Leistungen lt. Sparvertrag40,00 €Überweisung572,11 €</table>
+
+sub_title[[46, 359, 147, 376]]
+18. Aufgabe 
+
+text[[46, 378, 516, 407]]
+Herrn Groß wird kein Beitrag zur gesetzlichen Unfallversicherung abgezogen.
+Prüfen Sie, ab wann ein Arbeitnehmer gesetzlich unfallversichert ist! 
+
+text[[51, 407, 325, 423]]
+1. Mit Unterzeichnung des Arbeitsvertrages 
+
+text[[51, 421, 291, 437]]
+2. Mit Beginn des Arbeitsverhältnisses 
+
+text[[51, 435, 678, 452]]
+3. Mit der Abführung der ersten Sozialversicherungsbeiträge des Arbeitnehmers durch den Arbeitgeber 
+
+text[[51, 450, 444, 466]]
+4. Mit der namentlichen Meldung bei der Berufsgenossenschaft 
+
+text[[51, 465, 234, 480]]
+5. Nach Ablauf der Probezeit 
+
+sub_title[[46, 494, 147, 511]]
+19. Aufgabe 
+
+text[[46, 512, 495, 528]]
+Herr Groß wundert sich, warum keine Steuerabzüge einbehalten wurden. 
+
+text[[46, 526, 231, 541]]
+Erklären Sie den Sachverhalt! 
+
+text[[51, 540, 456, 557]]
+1. Das Steuerbrutto liegt unter dem steuerlichen Grundfreibetrag. 
+
+text[[51, 555, 416, 571]]
+2. Die Lohnsteuer wird nur einmal am Jahresende gezahlt. 
+
+text[[51, 569, 420, 585]]
+3. Die Lohnsteuer wird erst nach Ablauf der Probezeit fällig. 
+
+text[[51, 583, 521, 599]]
+4. Die Lohnsteuer von Auszubildenden wird vom Ausbildungsbetrieb gezahlt. 
+
+text[[51, 597, 352, 613]]
+5. Die Ausbildungsvergütung wird nie versteuert. 
+
+sub_title[[46, 628, 147, 644]]
+20. Aufgabe 
+
+text[[46, 645, 620, 673]]
+Ab nächsten Monat erhöht sich die Ausbildungsvergütung von Herrn Groß um 30,00 € brutto.
+Wie wirkt sich dies auf die künftige Entgeltabrechnung aus? 
+
+text[[51, 673, 424, 689]]
+1. Die vermögenswirksamen Leistungen steigen um 30,00 €. 
+
+text[[51, 688, 310, 704]]
+2. Das Gesamtbrutto steigt auf 793,00 €. 
+
+text[[51, 702, 555, 718]]
+3. Der Arbeitnehmeranteil zur gesetzlichen Rentenversicherung steigt um 30,00 €. 
+
+text[[51, 716, 555, 732]]
+4. Der Überweisungsbetrag auf das Girokonto des Herrn Groß steigt auf 602,11 €. 
+
+text[[51, 731, 295, 747]]
+5. Das Gesamtnetto steigt um 30,00 €.

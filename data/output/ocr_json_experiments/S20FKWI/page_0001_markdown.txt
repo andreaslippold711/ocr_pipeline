@@ -1,0 +1,98 @@
+text[[45, 68, 930, 116]]
+Bearbeiten Sie die Aufgaben, indem Sie die Kennziffern der richtigen Antworten, entsprechend den Bearbeitungshinweisen auf dem Deckblatt, in die Kästchen auf dem Lösungsbogen eintragen! Bei Offen-Antwort-Aufgaben (z. B. Rechenaufgaben) tragen Sie das Ergebnis in die Kästchen auf dem Lösungsbogen ein! 
+
+text[[45, 120, 400, 136]]
+Sie sind Mitarbeiter/Mitarbeiterin der Hotel Mayer GmbH. 
+
+sub_title[[45, 150, 137, 165]]
+## 1. Aufgabe 
+
+text[[45, 167, 746, 182]]
+In der Hotel Mayer GmbH wird der Ausbildungsvertrag für den neuen Auszubildenden Johannes Müller vorbereitet. 
+
+text[[45, 180, 805, 195]]
+Herr Müller wird eine Ausbildung zur Fachkraft im Gastgewerbe machen. Welche Vereinbarung verstößt gegen ein Gesetz? 
+
+text[[50, 196, 480, 211]]
+1. Die regelmäßige wöchentliche Ausbildungszeit beträgt 39 Stunden. 
+
+text[[50, 210, 330, 225]]
+2. Die Ausbildungsdauer beträgt 24 Monate. 
+
+text[[50, 224, 448, 240]]
+3. Die Ausbildungsvergütung kann auch bar ausgezahlt werden. 
+
+text[[50, 239, 270, 254]]
+4. Die Probezeit beträgt 2 Monate. 
+
+text[[50, 252, 597, 268]]
+5. Johannes Müller muss nach seiner Ausbildung mindestens 2 Jahre im Betrieb arbeiten. 
+
+sub_title[[45, 281, 137, 297]]
+## 2. Aufgabe 
+
+text[[45, 298, 941, 325]]
+Thomas Engel, 17 Jahre alt, macht bei der Hotel Mayer GmbH eine Berufsausbildung. Er legte am 27.02.2020 die Zwischenprüfung in den Räumen der Berufsschule ab. 
+
+text[[45, 325, 840, 353]]
+Für welchen Zeitraum musste die Hotel Mayer GmbH Herrn Engel nach dem Gesetz für die Zwischenprüfung insgesamt freistellen? Beachten Sie die abgebildeten Auszüge aus dem Gesetz und aus dem Kalender 2020! 
+
+text[[50, 363, 304, 379]]
+1. Vom 24.02. bis zum 28.02. ganztägig 
+
+text[[50, 378, 270, 394]]
+2. Am 26.02. und 27.02. ganztägig 
+
+text[[50, 392, 500, 408]]
+3. Am 26.02. ganztägig und am 27.02. für die Teilnahme an der Prüfung 
+
+text[[50, 406, 470, 422]]
+4. Am 27.02. für die Teilnahme an der Prüfung, am 28.02. ganztägig 
+
+text[[50, 421, 339, 437]]
+5. Am 27.02. für die Teilnahme an der Prüfung 
+
+sub_title[[56, 450, 333, 466]]
+### Jugendarbeitsschutzgesetz (JArbSchG) 
+
+sub_title[[56, 475, 508, 492]]
+#### § 10 Prüfungen und außerbetriebliche Ausbildungsmaßnahmen 
+
+text[[56, 500, 312, 515]]
+(1) Der Arbeitgeber hat den Jugendlichen 
+
+text[[86, 513, 900, 540]]
+1. für die Teilnahme an Prüfungen und Ausbildungsmaßnahmen, die auf Grund öffentlich-rechtlicher oder vertraglicher Bestimmungen außerhalb der Ausbildungsstätte durchzuführen sind, 
+
+text[[86, 538, 598, 565]]
+2. an dem Arbeitstag, der der schriftlichen Abschlussprüfung unmittelbar vorangeht, freizustellen. 
+
+table[[45, 588, 290, 735]]
+<table><td colspan="7">Februar 2020kWMoDiMiDoFrSaSo512634567897101112131415168171819202122239242526272829</table>
+
+sub_title[[45, 750, 283, 767]]
+### Situation zur 3. bis 6. Aufgabe 
+
+text[[45, 767, 737, 794]]
+Klara Fröhlich, 18 Jahre alt, wird seit 1. September 2018 in der Hotel Mayer GmbH zur Hotelfachfrau ausgebildet. Sie möchte jetzt einen anderen Ausbildungsberuf erlernen. 
+
+sub_title[[45, 807, 137, 823]]
+## 3. Aufgabe 
+
+text[[45, 825, 737, 840]]
+Stellen Sie fest, in welcher Rechtsgrundlage Frau Fröhlich sich über die genaue Kündigungsfrist informieren kann! 
+
+text[[50, 840, 210, 856]]
+1. Berufsbildungsgesetz 
+
+text[[50, 855, 234, 871]]
+2. Jugendarbeitsschutzgesetz 
+
+text[[50, 870, 225, 886]]
+3. Ausbildungsrahmenplan 
+
+text[[50, 885, 306, 900]]
+4. Verordnung über die Berufsausbildung 
+
+text[[50, 900, 222, 915]]
+5. Bürgerliches Gesetzbuch

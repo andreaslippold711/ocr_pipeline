@@ -1,0 +1,642 @@
+{
+  "metainformationen_pruefungsbogen": {
+    "Beruf": "Fachübergreifend",
+    "Prüfungstermin": "Sommer 2020",
+    "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+    "PruefungsCode": "S20FKWI"
+  },
+  "aufgaben": [
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 1,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "",
+        "Abbildungstext": "",
+        "Aufgabentext": "In der Hotel Mayer GmbH wird der Ausbildungsvertrag für den neuen Auszubildenden Johannes Müller vorbereitet.\nHerr Müller wird eine Ausbildung zur Fachkraft im Gastgewerbe machen. Welche Vereinbarung verstößt gegen ein Gesetz?",
+        "Antwortalternativen": [
+          "1. Die regelmäßige wöchentliche Ausbildungszeit beträgt 39 Stunden.",
+          "2. Die Ausbildungsdauer beträgt 24 Monate.",
+          "3. Die Ausbildungsvergütung kann auch bar ausgezahlt werden.",
+          "4. Die Probezeit beträgt 2 Monate.",
+          "5. Johannes Müller muss nach seiner Ausbildung mindestens 2 Jahre im Betrieb arbeiten."
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 2,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "",
+        "Abbildungstext": "",
+        "Aufgabentext": "Thomas Engel, 17 Jahre alt, macht bei der Hotel Mayer GmbH eine Berufsausbildung. Er legte am 27.02.2020 die Zwischenprüfung in den Räumen\nder Berufsschule ab.\nFür welchen Zeitraum musste die Hotel Mayer GmbH Herrn Engel nach dem Gesetz für die Zwischenprüfung insgesamt freistellen?\nBeachten Sie die abgebildeten Auszüge aus dem Gesetz und aus dem Kalender 2020!",
+        "Antwortalternativen": [
+          "1. Vom 24.02. bis zum 28.02. ganztägig",
+          "2. Am 26.02. und 27.02. ganztägig",
+          "3. Am 26.02. ganztägig und am 27.02. für die Teilnahme an der Prüfung",
+          "4. Am 27.02. für die Teilnahme an der Prüfung, am 28.02. ganztägig",
+          "5. Am 27.02. für die Teilnahme an der Prüfung\n\nJugendarbeitsschutzgesetz (JArbSchG)\n\n§ 10 Prüfungen und außerbetriebliche Ausbildungsmaßnahmen\n\n(1) Der Arbeitgeber hat den Jugendlichen",
+          "1. für die Teilnahme an Prüfungen und Ausbildungsmaßnahmen, die auf Grund öffentlich-rechtlicher oder vertraglicher Bestimmungen\naußerhalb der Ausbildungsstätte durchzuführen sind,",
+          "2. an dem Arbeitstag, der der schriftlichen Abschlussprüfung unmittelbar vorangeht,\nfreizustellen.\n\n|Februar 2020|Col2|Col3|Col4|Col5|Col6|Col7|Col8|Col9|\n|---|---|---|---|---|---|---|---|---|\n|kW|Mo|Di|Mi|Do|Fr|Sa|So||\n|5||||||1|2||\n|6|3|4|5|6|7|8|9||\n|7|10|11|12|13|14|15|16||\n|8|17|18|19|20|21|22|23||\n|9|24|25|26|27|28|29|||\n||||||||||"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 3,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Klara Fröhlich, 18 Jahre alt, wird seit 1. September 2018 in der Hotel Mayer GmbH zur Hotelfachfrau ausgebildet.\nSie möchte jetzt einen anderen Ausbildungsberuf erlernen.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Stellen Sie fest, in welcher Rechtsgrundlage Frau Fröhlich sich über die genaue Kündigungsfrist informieren kann!",
+        "Antwortalternativen": [
+          "1. Berufsbildungsgesetz",
+          "2. Jugendarbeitsschutzgesetz",
+          "3. Ausbildungsrahmenplan",
+          "4. Verordnung über die Berufsausbildung",
+          "5. Bürgerliches Gesetzbuch"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 4,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Klara Fröhlich, 18 Jahre alt, wird seit 1. September 2018 in der Hotel Mayer GmbH zur Hotelfachfrau ausgebildet.\nSie möchte jetzt einen anderen Ausbildungsberuf erlernen.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Prüfen Sie, was Frau Fröhlich für eine rechtswirksame Kündigung angeben muss!",
+        "Antwortalternativen": [
+          "1. Den Ausbildungsbeginn",
+          "2. Den bisher in Anspruch genommenen Urlaub",
+          "3. Den neuen Ausbildungsberuf",
+          "4. Den Kündigungsgrund",
+          "5. Die Dauer der Probezeit"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 5,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Klara Fröhlich, 18 Jahre alt, wird seit 1. September 2018 in der Hotel Mayer GmbH zur Hotelfachfrau ausgebildet.\nSie möchte jetzt einen anderen Ausbildungsberuf erlernen.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Frau Fröhlich beantragt nach ihrer Kündigung ein qualifiziertes Arbeitszeugnis.\nBestimmen Sie die 2 Angaben, die ein qualifiziertes Arbeitszeugnis von einem einfachen Arbeitszeugnis unterscheiden!",
+        "Antwortalternativen": [
+          "1. „Frau Klara Fröhlich, geboren am 18. Januar 2002, …“",
+          "2. „…wohnhaft in Neustadt, …“",
+          "3. „… wurde vom 1. September 2018 bis zum … in unserem Hause zur Hotelfachfrau ausgebildet.“",
+          "4. „Frau Fröhlich erledigte die ihr übertragenen Aufgaben zu unserer Zufriedenheit.“",
+          "5. „Ihr Verhalten war stets einwandfrei.“",
+          "6. „Hotel Mayer GmbH, Neustadt, den … 2020, Unterschrift: Robert Hartmann, Geschäftsführer“"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 6,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Klara Fröhlich, 18 Jahre alt, wird seit 1. September 2018 in der Hotel Mayer GmbH zur Hotelfachfrau ausgebildet.\nSie möchte jetzt einen anderen Ausbildungsberuf erlernen.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Frau Fröhlich ist mit dem ausgestellten Arbeitszeugnis nicht einverstanden und fordert Nachbesserungen.\nDie Gespräche mit ihrem Ausbildungsbetrieb führen jedoch zu keiner Einigung. Letztendlich möchte sie klagen.\nBenennen Sie das zuständige Gericht!",
+        "Antwortalternativen": [
+          "1. Arbeitsgericht",
+          "2. Amtsgericht",
+          "3. Landgericht",
+          "4. Sozialgericht",
+          "5. Verwaltungsgericht"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 7,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "",
+        "Abbildungstext": "",
+        "Aufgabentext": "Für Ihre Branche wurde ein neuer Tarifvertrag abgeschlossen. Es wurde eine Laufzeit von 12 Monaten vereinbart.\nWelche Bedeutung hat diese Vereinbarung?",
+        "Antwortalternativen": [
+          "1. Der Tarifvertrag endet automatisch nach 12 Monaten.",
+          "2. Nur wenn beide Tarifparteien den Tarifvertrag gemeinsam kündigen, endet er nach 12 Monaten.",
+          "3. Jede Tarifpartei kann den Tarifvertrag nach 12 Monaten einseitig kündigen.",
+          "4. Der Tarifvertrag kann nur vom Bundesminister für Arbeit und Soziales nach 12 Monaten gekündigt werden.",
+          "5. Wenn der Tarifvertrag nicht gekündigt wird, verlängert er sich automatisch um weitere 12 Monate."
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 8,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "",
+        "Abbildungstext": "",
+        "Aufgabentext": "Sie wurden befördert und erhalten Ihre monatliche Entgeltabrechnung, die nachstehend auszugsweise abgebildet ist:\n\nBruttoentgelt 2.500,00 €\nLohnsteuer 300,58 €\nSolidaritätszuschlag 16,53 €\nArbeitnehmeranteil zur gesetzlichen Sozialversicherung insgesamt 512,50 €\nAuszahlungsbetrag .................\n\nErmitteln Sie den Auszahlungsbetrag in €!",
+        "Antwortalternativen": []
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 9,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Frau Grimm, 22 Jahre alt, ist Restaurantfachfrau in der Hotel Mayer GmbH. Fünf Monate nach ihrem Eintritt in die Hotel Mayer GmbH finden in dem\nBetrieb Betriebsratswahlen statt. Frau Grimm informiert sich über Wahl und Aufgaben des Betriebsrates.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Prüfen Sie, ob Frau Grimm sich in den Betriebsrat wählen lassen darf!",
+        "Antwortalternativen": [
+          "1. Ja, weil Frau Grimm volljährig ist",
+          "2. Ja, weil Frau Grimm eine abgeschlossene Berufsausbildung hat",
+          "3. Ja, weil jeder Arbeitnehmer das aktive Wahlrecht besitzt",
+          "4. Nein, weil Frau Grimm noch nicht lange genug in dem Betrieb beschäftigt ist",
+          "5. Nein, weil Frau Grimm kein Gewerkschaftsmitglied ist",
+          "6. Nein, weil Frau Grimm sich zuerst für die Jugend- und Auszubildendenvertretung zur Wahl stellen muss"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 10,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Frau Grimm, 22 Jahre alt, ist Restaurantfachfrau in der Hotel Mayer GmbH. Fünf Monate nach ihrem Eintritt in die Hotel Mayer GmbH finden in dem\nBetrieb Betriebsratswahlen statt. Frau Grimm informiert sich über Wahl und Aufgaben des Betriebsrates.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Welche Interessen vertritt der Betriebsrat gemäß Betriebsverfassungsgesetz?",
+        "Antwortalternativen": [
+          "1. Die Interessen der Arbeitgeber",
+          "2. Die Interessen der Arbeitnehmer",
+          "3. Die Interessen der leitenden Angestellten",
+          "4. Die Interessen der Gewerkschaft",
+          "5. Die Interessen der Bundesagentur für Arbeit"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 11,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Frau Grimm, 22 Jahre alt, ist Restaurantfachfrau in der Hotel Mayer GmbH. Fünf Monate nach ihrem Eintritt in die Hotel Mayer GmbH finden in dem\nBetrieb Betriebsratswahlen statt. Frau Grimm informiert sich über Wahl und Aufgaben des Betriebsrates.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Frau Horvath, 28 Jahre alt, arbeitet seit 01.03.2020 in der Hotel Mayer GmbH, Probezeit 6 Monate. Am 20.04.2020 teilt sie ihrem Arbeitgeber mit,\ndass sie im 3. Monat schwanger ist. Sie wendet sich an den Betriebsrat.\nWelche Information des Betriebsrates ist richtig?",
+        "Antwortalternativen": [
+          "1. Frau Horvath kann nur mit Zustimmung der Gleichstellungsbeauftragten gekündigt werden.",
+          "2. Frau Horvath kann fristlos gekündigt werden, weil sie im Vorstellungsgespräch die Frage nach einer möglichen Schwangerschaft verneint hat.",
+          "3. Frau Horvath kann fristlos gekündigt werden, da sie sich noch in der Probezeit befindet.",
+          "4. Frau Horvath kann fristgerecht zum 30.06.2020 gekündigt werden.",
+          "5. Frau Horvath kann nicht ordentlich gekündigt werden, weil für sie jetzt ein besonderer Kündigungsschutz gilt."
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 12,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Ihr Kollege Herr Binz ist 43 Jahre alt und seit 18 Jahren in dem Betrieb beschäftigt. Am 31.03.2020 hat Herr Binz einen Unfall auf dem direkten\nWeg zur Arbeit.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Herr Binz hat sich bei dem Unfall verletzt.\nWelche Versicherung kommt letztlich für seine Heilkosten auf?",
+        "Antwortalternativen": [
+          "1. Die gesetzliche Krankenversicherung",
+          "2. Die private Krankenversicherung",
+          "3. Die gesetzliche Unfallversicherung",
+          "4. Die private Unfallversicherung",
+          "5. Die private Lebensversicherung"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 13,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Ihr Kollege Herr Binz ist 43 Jahre alt und seit 18 Jahren in dem Betrieb beschäftigt. Am 31.03.2020 hat Herr Binz einen Unfall auf dem direkten\nWeg zur Arbeit.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Geben Sie an, für wie viele Wochen Herr Binz maximal Entgeltfortzahlung vom Arbeitgeber erhält!",
+        "Antwortalternativen": []
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 14,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Ihr Kollege Herr Binz ist 43 Jahre alt und seit 18 Jahren in dem Betrieb beschäftigt. Am 31.03.2020 hat Herr Binz einen Unfall auf dem direkten\nWeg zur Arbeit.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Herr Binz wird für insgesamt 10 Wochen arbeitsunfähig geschrieben.\nIm Anschluss an die Entgeltfortzahlung durch seinen Arbeitgeber bekommt er weiterhin Leistungen zur Finanzierung seines Lebensunterhalts.\nWelche Leistung würde er aufgrund des Unfalls von der gesetzlichen Sozialversicherung bekommen?",
+        "Antwortalternativen": [
+          "1. Kurzarbeitergeld",
+          "2. Schmerzensgeld",
+          "3. Verletztengeld",
+          "4. Wegegeld",
+          "5. Kindergeld"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 15,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Frau Klein, 32 Jahre, möchte zum 01.01.2021 eine Zahnzusatzversicherung abschließen.\nDazu vergleicht sie die beiden Tarife eines Anbieters (siehe Abbildung!).\n\n|Tarife Zahnzusatzversicherung|Col2|Col3|\n|---|---|---|\n|Eintrittsalter in Jahren *|Tarif Zahn\\Privat Beitrag in € pro Monat|Tarif Zahn\\Komfort Beitrag in € pro Monat|\n|bis 15|5,95|12,10|\n|16 – 20|6,35|11,80|\n|21 – 25|9,75|19,70|\n|26 – 30|11,10|23,40|\n|31 – 35|12,35|26,90|\n|36 – 40|13,35|29,50|\n|41 – 45|14,35|32,40|\n|46 – 50|15,30|35,90|\n|51 – 55|16,10|39,10|\n|56 – 60|17,30|42,30|\n\n\n\n*Als Eintrittsalter gilt der Unterschied an Jahren zwischen dem Geburtsjahr und dem\nJahr des Versicherungsbeginns.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Um wie viel € pro Jahr ist für Frau Klein der Tarif Zahn/Privat günstiger als der Tarif Zahn/Komfort?",
+        "Antwortalternativen": []
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 16,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Frau Klein, 32 Jahre, möchte zum 01.01.2021 eine Zahnzusatzversicherung abschließen.\nDazu vergleicht sie die beiden Tarife eines Anbieters (siehe Abbildung!).\n\n|Tarife Zahnzusatzversicherung|Col2|Col3|\n|---|---|---|\n|Eintrittsalter in Jahren *|Tarif Zahn\\Privat Beitrag in € pro Monat|Tarif Zahn\\Komfort Beitrag in € pro Monat|\n|bis 15|5,95|12,10|\n|16 – 20|6,35|11,80|\n|21 – 25|9,75|19,70|\n|26 – 30|11,10|23,40|\n|31 – 35|12,35|26,90|\n|36 – 40|13,35|29,50|\n|41 – 45|14,35|32,40|\n|46 – 50|15,30|35,90|\n|51 – 55|16,10|39,10|\n|56 – 60|17,30|42,30|\n\n\n\n*Als Eintrittsalter gilt der Unterschied an Jahren zwischen dem Geburtsjahr und dem\nJahr des Versicherungsbeginns.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Welche gesetzliche Sozialversicherung ergänzt Frau Klein durch ihre Zahn-Zusatzversicherung?",
+        "Antwortalternativen": [
+          "1. Die gesetzliche Arbeitslosenversicherung",
+          "2. Die gesetzliche Krankenversicherung",
+          "3. Die gesetzliche Rentenversicherung",
+          "4. Die gesetzliche Pflegeversicherung",
+          "5. Die gesetzliche Unfallversicherung"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 17,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "",
+        "Abbildungstext": "",
+        "Aufgabentext": "Ihr Freund Henry hat eine ordentliche Kündigung erhalten. Henry will Arbeitslosengeld I (ALG I) beantragen.\nWas prüft die Bundesagentur für Arbeit bei einem Antrag auf ALG I?",
+        "Antwortalternativen": [
+          "1. Das Vermögen des Antragstellers",
+          "2. Das Einkommen des Ehepartners",
+          "3. Das durchschnittliche Jahreseinkommen des Antragstellers in den letzten 3 Jahren",
+          "4. Den Kündigungsgrund des Arbeitgebers",
+          "5. Die Beitragsmonate, die der Antragsteller in die Arbeitslosenversicherung eingezahlt hat\n\nBitte wenden!"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 18,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Der 16-jährige Georg Groß hat am 01.02.2020 eine Berufsausbildung in der Hotel Mayer GmbH begonnen. Seine monatliche Ausbildungsvergütung\nbeträgt 750,00 € brutto. Herr Groß erhält für Februar 2020 die auszugsweise abgebildete Entgeltabrechnung:\n\nAusbildungsvergütung 750,00 €\n\nAG-Leistungen Vermögensbildung 13,00 €\n\n-  Gesamtbrutto 763,00 €\n\n-  Steuerbrutto 763,00 €\n\n-  SV-Brutto 763,00 €\n\nLohnsteuer 0,00 €\n\nKirchensteuer 0,00 €\n\nSolZ 0,00 €\n\nAV-Arbeitnehmeranteil 9,16 €\n\nRV-Arbeitnehmeranteil 70,96 €\n\nKV-Arbeitnehmeranteil 59,13 €\n\nPV-Arbeitnehmeranteil 11,64 €\n\nGesamtnetto 612,11 €\n\nVermögenswirksame Leistungen lt. Sparvertrag 40,00 €\n\nÜberweisung 572,11 €",
+        "Abbildungstext": "",
+        "Aufgabentext": "Herrn Groß wird kein Beitrag zur gesetzlichen Unfallversicherung abgezogen.\nPrüfen Sie, ab wann ein Arbeitnehmer gesetzlich unfallversichert ist!",
+        "Antwortalternativen": [
+          "1. Mit Unterzeichnung des Arbeitsvertrages",
+          "2. Mit Beginn des Arbeitsverhältnisses",
+          "3. Mit der Abführung der ersten Sozialversicherungsbeiträge des Arbeitnehmers durch den Arbeitgeber",
+          "4. Mit der namentlichen Meldung bei der Berufsgenossenschaft",
+          "5. Nach Ablauf der Probezeit"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 19,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Der 16-jährige Georg Groß hat am 01.02.2020 eine Berufsausbildung in der Hotel Mayer GmbH begonnen. Seine monatliche Ausbildungsvergütung\nbeträgt 750,00 € brutto. Herr Groß erhält für Februar 2020 die auszugsweise abgebildete Entgeltabrechnung:\n\nAusbildungsvergütung 750,00 €\n\nAG-Leistungen Vermögensbildung 13,00 €\n\n-  Gesamtbrutto 763,00 €\n\n-  Steuerbrutto 763,00 €\n\n-  SV-Brutto 763,00 €\n\nLohnsteuer 0,00 €\n\nKirchensteuer 0,00 €\n\nSolZ 0,00 €\n\nAV-Arbeitnehmeranteil 9,16 €\n\nRV-Arbeitnehmeranteil 70,96 €\n\nKV-Arbeitnehmeranteil 59,13 €\n\nPV-Arbeitnehmeranteil 11,64 €\n\nGesamtnetto 612,11 €\n\nVermögenswirksame Leistungen lt. Sparvertrag 40,00 €\n\nÜberweisung 572,11 €",
+        "Abbildungstext": "",
+        "Aufgabentext": "Herr Groß wundert sich, warum keine Steuerabzüge einbehalten wurden.\nErklären Sie den Sachverhalt!",
+        "Antwortalternativen": [
+          "1. Das Steuerbrutto liegt unter dem steuerlichen Grundfreibetrag.",
+          "2. Die Lohnsteuer wird nur einmal am Jahresende gezahlt.",
+          "3. Die Lohnsteuer wird erst nach Ablauf der Probezeit fällig.",
+          "4. Die Lohnsteuer von Auszubildenden wird vom Ausbildungsbetrieb gezahlt.",
+          "5. Die Ausbildungsvergütung wird nie versteuert."
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 20,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Der 16-jährige Georg Groß hat am 01.02.2020 eine Berufsausbildung in der Hotel Mayer GmbH begonnen. Seine monatliche Ausbildungsvergütung\nbeträgt 750,00 € brutto. Herr Groß erhält für Februar 2020 die auszugsweise abgebildete Entgeltabrechnung:\n\nAusbildungsvergütung 750,00 €\n\nAG-Leistungen Vermögensbildung 13,00 €\n\n-  Gesamtbrutto 763,00 €\n\n-  Steuerbrutto 763,00 €\n\n-  SV-Brutto 763,00 €\n\nLohnsteuer 0,00 €\n\nKirchensteuer 0,00 €\n\nSolZ 0,00 €\n\nAV-Arbeitnehmeranteil 9,16 €\n\nRV-Arbeitnehmeranteil 70,96 €\n\nKV-Arbeitnehmeranteil 59,13 €\n\nPV-Arbeitnehmeranteil 11,64 €\n\nGesamtnetto 612,11 €\n\nVermögenswirksame Leistungen lt. Sparvertrag 40,00 €\n\nÜberweisung 572,11 €",
+        "Abbildungstext": "",
+        "Aufgabentext": "Ab nächsten Monat erhöht sich die Ausbildungsvergütung von Herrn Groß um 30,00 € brutto.\nWie wirkt sich dies auf die künftige Entgeltabrechnung aus?",
+        "Antwortalternativen": [
+          "1. Die vermögenswirksamen Leistungen steigen um 30,00 €.",
+          "2. Das Gesamtbrutto steigt auf 793,00 €.",
+          "3. Der Arbeitnehmeranteil zur gesetzlichen Rentenversicherung steigt um 30,00 €.",
+          "4. Der Überweisungsbetrag auf das Girokonto des Herrn Groß steigt auf 602,11 €.",
+          "5. Das Gesamtnetto steigt um 30,00 €."
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 21,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Der 16-jährige Georg Groß hat am 01.02.2020 eine Berufsausbildung in der Hotel Mayer GmbH begonnen. Seine monatliche Ausbildungsvergütung\nbeträgt 750,00 € brutto. Herr Groß erhält für Februar 2020 die auszugsweise abgebildete Entgeltabrechnung:\n\nAusbildungsvergütung 750,00 €\n\nAG-Leistungen Vermögensbildung 13,00 €\n\n-  Gesamtbrutto 763,00 €\n\n-  Steuerbrutto 763,00 €\n\n-  SV-Brutto 763,00 €\n\nLohnsteuer 0,00 €\n\nKirchensteuer 0,00 €\n\nSolZ 0,00 €\n\nAV-Arbeitnehmeranteil 9,16 €\n\nRV-Arbeitnehmeranteil 70,96 €\n\nKV-Arbeitnehmeranteil 59,13 €\n\nPV-Arbeitnehmeranteil 11,64 €\n\nGesamtnetto 612,11 €\n\nVermögenswirksame Leistungen lt. Sparvertrag 40,00 €\n\nÜberweisung 572,11 €",
+        "Abbildungstext": "",
+        "Aufgabentext": "Welche 3 Informationen kann der Ausbildungsbetrieb den „elektronischen Lohnsteuerabzugsmerkmalen (ELStAM)“ unter anderem entnehmen?",
+        "Antwortalternativen": [
+          "1. Die Lohnsteuerklasse",
+          "2. Die Anzahl der Kinderfreibeträge",
+          "3. Bei welcher Krankenkasse Herr Groß versichert ist",
+          "4. Bei welcher Bank Herr Groß ein Girokonto hat",
+          "5. Ob Herr Groß noch bei den Eltern wohnt",
+          "6. Ob Herr Groß kirchensteuerpflichtig ist"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 22,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Der 16-jährige Georg Groß hat am 01.02.2020 eine Berufsausbildung in der Hotel Mayer GmbH begonnen. Seine monatliche Ausbildungsvergütung\nbeträgt 750,00 € brutto. Herr Groß erhält für Februar 2020 die auszugsweise abgebildete Entgeltabrechnung:\n\nAusbildungsvergütung 750,00 €\n\nAG-Leistungen Vermögensbildung 13,00 €\n\n-  Gesamtbrutto 763,00 €\n\n-  Steuerbrutto 763,00 €\n\n-  SV-Brutto 763,00 €\n\nLohnsteuer 0,00 €\n\nKirchensteuer 0,00 €\n\nSolZ 0,00 €\n\nAV-Arbeitnehmeranteil 9,16 €\n\nRV-Arbeitnehmeranteil 70,96 €\n\nKV-Arbeitnehmeranteil 59,13 €\n\nPV-Arbeitnehmeranteil 11,64 €\n\nGesamtnetto 612,11 €\n\nVermögenswirksame Leistungen lt. Sparvertrag 40,00 €\n\nÜberweisung 572,11 €",
+        "Abbildungstext": "",
+        "Aufgabentext": "Herr Groß erhält von seinem Ausbilder eine Abmahnung. Da er damit nicht einverstanden ist, möchte er dagegen vorgehen.\nNennen Sie die gemäß Berufsbildungsgesetz zuständige Stelle, an die er sich wenden kann!",
+        "Antwortalternativen": [
+          "1. Die Schlichtungsstelle der IHK",
+          "2. Das Amtsgericht",
+          "3. Die Agentur für Arbeit",
+          "4. Die Gewerbeaufsichtsbehörde",
+          "5. Das Sozialgericht"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 23,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Der 16-jährige Christian Baum ist Auszubildender in der Hotel Mayer GmbH. Herr Baum erhält den folgenden Dienstplan für die 19. Kalenderwoche:\n\n|Dienstplan für Christian Baum|Col2|\n|---|---|\n|Wochentag|Schicht|\n|Montag|07:00 bis 16:00 Uhr|\n|Dienstag|08:00 bis 17:00 Uhr|\n|Mittwoch|08:00 bis 17:00 Uhr|\n|Donnerstag|10:00 bis 19:00 Uhr|\n|Freitag|???|\n|Samstag|Frei|\n|Sonntag|Frei|\n\n\nDienstplan für Christian Baum\nWochentag Schicht\nMontag 07:00 bis 16:00 Uhr\nDienstag 08:00 bis 17:00 Uhr\nMittwoch 08:00 bis 17:00 Uhr\nDonnerstag 10:00 bis 19:00 Uhr\nFreitag ???\nSamstag Frei\nSonntag Frei",
+        "Abbildungstext": "",
+        "Aufgabentext": "Wie viele Minuten Ruhepause(n) muss Herr Baum am Montag mindestens haben?",
+        "Antwortalternativen": []
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 24,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Der 16-jährige Christian Baum ist Auszubildender in der Hotel Mayer GmbH. Herr Baum erhält den folgenden Dienstplan für die 19. Kalenderwoche:\n\n|Dienstplan für Christian Baum|Col2|\n|---|---|\n|Wochentag|Schicht|\n|Montag|07:00 bis 16:00 Uhr|\n|Dienstag|08:00 bis 17:00 Uhr|\n|Mittwoch|08:00 bis 17:00 Uhr|\n|Donnerstag|10:00 bis 19:00 Uhr|\n|Freitag|???|\n|Samstag|Frei|\n|Sonntag|Frei|\n\n\nDienstplan für Christian Baum\nWochentag Schicht\nMontag 07:00 bis 16:00 Uhr\nDienstag 08:00 bis 17:00 Uhr\nMittwoch 08:00 bis 17:00 Uhr\nDonnerstag 10:00 bis 19:00 Uhr\nFreitag ???\nSamstag Frei\nSonntag Frei",
+        "Abbildungstext": "",
+        "Aufgabentext": "Wann darf Herr Baum am Freitag frühestens beschäftigt werden?\nTragen Sie die Uhrzeit (Std.:Min.) in die Kästchen auf dem Lösungsbogen ein!",
+        "Antwortalternativen": []
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 25,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "",
+        "Abbildungstext": "",
+        "Aufgabentext": "Die Freunde Jürgen Sommer und Matthias Winter ziehen nach ihrer Ausbildung nach Neustadt und machen sich dort selbstständig.\nSie wählen die Rechtsform der GmbH. Herr Winter bringt eine Einlage von 10.000,00 € in die GmbH ein.\nWie viel € muss Herr Sommer als Einlage einbringen, wenn die GmbH mit dem gesetzlich vorgeschriebenen Mindest-Stammkapital gegründet\nwerden soll?\n\n\nBitte wenden!",
+        "Antwortalternativen": []
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 26,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Frau Herzog, 24 Jahre alt, wird in eine andere Wohnung umziehen und möchte sich eine neue Waschmaschine kaufen.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Welche Eigenschaft der Waschmaschine trägt zum Umweltschutz bei?",
+        "Antwortalternativen": [
+          "1. Höhenverstellbarkeit",
+          "2. Gewährleistung 2 Jahre",
+          "3. Modernes Design",
+          "4. Energieeffizienzklasse (EU) A+++",
+          "5. 4 Farben zur Auswahl"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 27,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Frau Herzog, 24 Jahre alt, wird in eine andere Wohnung umziehen und möchte sich eine neue Waschmaschine kaufen.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Die neue Waschmaschine wird geliefert. Als Frau Herzog nach einer Woche damit waschen möchte, funktioniert diese nicht.\nFrau Herzog reklamiert beim Händler.\nWelche 2 vorrangigen Rechte hat Frau Herzog?",
+        "Antwortalternativen": [
+          "1. Recht auf Nachlass auf den Kaufpreis.",
+          "2. Recht auf Lieferung einer neuen Waschmaschine",
+          "3. Recht auf Schadenersatz",
+          "4. Recht auf Beseitigung des Mangels (Reparatur)",
+          "5. Recht auf Rücktritt vom Kaufvertrag",
+          "6. Recht auf ein hochwertigeres Modell"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 28,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Frau Herzog, 24 Jahre alt, wird in eine andere Wohnung umziehen und möchte sich eine neue Waschmaschine kaufen.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Frau Herzog tätigt im Zusammenhang mit dem Umzug verschiedene Rechtsgeschäfte.\nStellen Sie fest, in welchem Fall sie ein einseitiges Rechtsgeschäft tätigt!",
+        "Antwortalternativen": [
+          "1. Sie kündigt den Mietvertrag für ihre alte Wohnung fristgerecht.",
+          "2. Ihr Bruder leiht ihr sein großes Auto für den Umzug.",
+          "3. Ihre Eltern verwahren einige ihrer Möbelstücke in ihrer Garage.",
+          "4. Sie kauft dem Vorbesitzer die Kücheneinrichtung ab.",
+          "5. Sie mietet von einem Baumarkt eine Schlagbohrmaschine, um Regale anzubringen."
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 29,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "",
+        "Abbildungstext": "",
+        "Aufgabentext": "Der Staat hat verschiedene Maßnahmen ergriffen, um Verbraucher zu schützen.\nPrüfen Sie, welche Maßnahme nicht dem Verbraucherschutz dient!",
+        "Antwortalternativen": [
+          "1. Preisangabe pro Einheit im Einzelhandel, z. B. € pro 100 g",
+          "2. Angabe von Endpreisen (inkl. gesetzlicher Umsatzsteuer) im Getränkemarkt",
+          "3. Erhöhung des gesetzlichen Mindestlohns",
+          "4. 2-jährige Gewährleistung des Herstellers auf eine elektrische Zahnbürste",
+          "5. 14-tägige Widerrufsfrist bei im Internet geschlossenen Kaufverträgen"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Sommer 2020",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 30,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "",
+        "Abbildungstext": "",
+        "Aufgabentext": "Sie gehen im Supermarkt einkaufen.\nFür welchen Artikel muss auf der Rechnung 7 % Umsatzsteuer ausgewiesen werden?",
+        "Antwortalternativen": [
+          "1. Für das Toilettenpapier",
+          "2. Für das Reinigungsmittel",
+          "3. Für die Erdbeeren",
+          "4. Für die Teelichter",
+          "5. Für die Teekanne\n\nPRÜFUNGSZEIT – NICHT BESTANDTEIL DER PRÜFUNG!\nWie beurteilen Sie nach der Bearbeitung der Aufgaben die zur Verfügung stehende Prüfungszeit?",
+          "1. Sie hätte kürzer sein können.",
+          "2. Sie war angemessen."
+        ]
+      }
+    }
+  ]
+}

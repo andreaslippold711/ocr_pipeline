@@ -1,0 +1,123 @@
+sub_title[[61, 115, 333, 134]]
+Berufsausbildungsvertrag 
+
+text[[61, 131, 339, 146]]
+(§§ 10, 11 Berufsbildungsgesetz - BBiG) 
+
+text[[61, 143, 360, 156]]
+Zwischen dem Ausbildenden (Ausbildungsbetrieb) 
+
+text[[61, 161, 155, 175]]
+Öffentlicher Dienst? 
+
+table[[61, 177, 456, 386]]
+<table>Firmenident-Nr.Tel.-Nr.158/069 767879<td colspan="2">Anschrift des Ausbildenden<td colspan="2">Hotel GmbH<td colspan="2">Straße, Hausnummer<td colspan="2">Zeit 30PLZOrt60313Frankfurt/Main<td colspan="2">E-Mail-Adresse des Ausbildenden<br/>personal@hotel.de<td colspan="2">Verantwortliche(r) Ausbilder(in)<br/>Herr/Frau geboren am<br/>Sommer, Hanna 10.10.1982</table>
+
+text[[61, 390, 230, 402]]
+wird nachstehender Vertrag zur 
+
+text[[61, 400, 240, 412]]
+Ausbildung im Ausbildungsberuf 
+
+text[[61, 415, 270, 428]]
+mit der Fachrichtung/dem Schwerpunkt/ 
+
+text[[61, 428, 500, 441]]
+dem Wahlbaustein etc. nach Maßgabe der Ausbildungsordnung 2) geschlossen. 
+
+image[[470, 95, 592, 135]]
+ 
+
+text[[470, 145, 830, 159]]
+und der / dem Auszubildenden weiblich x männlich 
+
+table[[470, 177, 861, 386]]
+<table>NameVornameSchmittPetra<td colspan="2">Straße, Hausnummer<br/>Karlsstr. 20PLZOrt60329Frankfurt/Main<td colspan="2">Geburtsdatum<br/>15.11.2002<td colspan="2">Staatsangehörigkeit<br/>deutschGesetzliche Vertreter 1)<td colspan="2">Name, Vornamen der gesetzlichen Vertreter<br/>Schmitt, Ursula und Ernst<td colspan="2">Straße, Hausnummer<br/>Karlsstr. 20PLZOrt60329Frankfurt/Main</table>
+
+text[[78, 455, 860, 504]]
+Änderungen des wesentlichen Vertragsinhaltes sind vom Ausbildenden unverzüglich zur Eintragung in das Verzeichnis der Berufsausbildungsverhältnisse bei der Industrie- und Handelskammer anzuzeigen. Die beigefügten Angaben zur sachlichen und zeitlichen Gliederung des Ausbildungsablaufs (Ausbildungsplan) sind Bestandteil dieses Vertrages. Die Vertragsparteien willigen freiwillig ein, dass personenbezogene Daten aus dem Ausbildungsvertrag an eine zentrale Datenbank der Agentur für Arbeit weitergeleitet werden. Die Übermittlung erfolgt zur Erkennung von Doppelabschlüssen. Den Vertragsparteien ist bekannt, dass bei Nichterfüllung dieser Einwilligung keine Nachteile zu befürchten sind. 
+
+text[[61, 519, 430, 533]]
+A Die Ausbildungszeit beträgt nach der Ausbildungsordnung 
+
+text[[100, 533, 440, 548]]
+24 Monate. Die vorausgegangene Ausbildung/Vorbildung 
+
+text[[88, 575, 420, 600]]
+wird mit Monaten angerechnet, bzw. es wird eine entsprechende Verkürzung beantragt. 
+
+text[[88, 600, 270, 612]]
+Das Berufsausbildungsverhältnis 
+
+text[[88, 612, 330, 636]]
+beginnt 01.08.2019 endet am 31.07.2021 
+
+text[[61, 640, 330, 653]]
+B Die Probezeit (§ 1 Nr. 2) beträgt Monate. 3) 
+
+text[[61, 655, 440, 682]]
+C Die Ausbildung findet vorbehaltlich der Regelungen nach D in Frankfurt/Main 
+
+text[[88, 699, 450, 733]]
+und den mit dem Betriebssitz für die Ausbildung üblicherweise zusammenhängenden Bau-, Montage- und sonstigen Arbeitsstellen statt (§ 3 Nr. 12). 
+
+text[[61, 732, 420, 756]]
+D Ausbildungsmaßnahmen außerhalb der Ausbildungsstätte (§ 3 Nr. 12) mit Zeitangabe 
+
+text[[61, 784, 450, 808]]
+E Der Ausbildende zahlt der/dem Auszubildenden eine angemessene Vergütung (§ 5); diese beträgt zur Zeit monatlich brutto 
+
+text[[61, 808, 330, 822]]
+€ € 850,00 € 900,00 
+
+text[[61, 824, 430, 836]]
+im ersten zweiten dritten vierten 
+
+text[[88, 837, 440, 862]]
+Ausbildungsjahr.
+Öffentliche Förderung der Ausbildung (monatlich, regelmäßig
+> 50 % der Kosten): nein ja, wenn ja 
+
+text[[88, 872, 345, 883]]
+Sonderprogramme von Bund/Land/Kommune 
+
+text[[88, 885, 440, 908]]
+außerbetriebliche Berufsausbildung nach § 241 Abs. 2 SGB III
+(i. d. R. von der Bundesagentur für Arbeit geförderte Maßnahmen) 
+
+text[[88, 910, 420, 933]]
+außerbetriebliche Berufsausbildung für behinderte Menschen
+bzw. Reha nach § 100 Nr. 5 SGB III 
+
+text[[470, 519, 850, 533]]
+F Die regelmäßige Ausbildungszeit (§ 6 Nr. 1) beträgt in Stunden: 
+
+text[[500, 533, 771, 547]]
+täglich 4) 8 wöchentlich 4) 
+
+text[[500, 549, 625, 561]]
+Teilzeitberufsausbildung 
+
+text[[500, 560, 770, 573]]
+wird beantragt ja nein 
+
+text[[470, 575, 860, 598]]
+G Der Ausbildende gewährt der/dem Auszubildenden Urlaub nach den geltenden Bestimmungen. Es besteht folgender Urlaubsanspruch: 
+
+table[[470, 598, 860, 666]]
+<table>im Jahr2019202020212022Werktage133018Arbeitstage</table>
+
+text[[470, 657, 830, 680]]
+H Hinweis auf anzuwendende Tarifverträge und Betriebsvereinbarungen / sonstige Vereinbarungen (§ 11) 
+
+sub_title[[470, 697, 775, 712]]
+Der gültige Tarifvertrag wird angewandt. 
+
+text[[470, 730, 825, 750]]
+1) Verletzungsberechtigt sind beide Eltern gemeinsam, soweit nicht die Vertretungsberechtigung nur einem
+Elternteil zuteht. Ist ein Vormund bestellt, so bedarf dieser zum Abschluss des Ausbildungsvertrages
+2) Sorgfältige Ausbildungsordnung nicht erlassen ist, sind gem. § 104 Abs. 1 BBG die bisherigen
+Ordnungsmittel anzuwenden. 
+
+text[[470, 750, 800, 760]]
+3) Die Probezeit muss mind

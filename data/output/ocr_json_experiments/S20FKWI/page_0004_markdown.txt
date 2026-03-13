@@ -1,0 +1,29 @@
+sub_title[[44, 66, 312, 83]]
+Situation zur 15. und 16. Aufgabe 
+
+text[[44, 81, 586, 96]]
+Frau Klein, 32 Jahre, möchte zum 01.01.2021 eine Zahnzusatzversicherung abschließen. 
+
+text[[44, 94, 485, 108]]
+Dazu vergleicht sie die beiden Tarife eines Anbieters (siehe Abbildung!). 
+
+sub_title[[78, 112, 250, 126]]
+Tarife Zahnzusatzversicherung 
+
+table[[78, 128, 560, 315]]
+<table>Eintrittsalter in Jahren *Tarif Zahn\Privat Beitrag in € pro MonatTarif Zahn\Komfort Beitrag in € pro Monatbis 155,9512,1016 - 206,3511,8021 - 259,7519,7026 - 3011,1023,4031 - 3512,3526,9036 - 4013,3529,5041 - 4514,3532,4046 - 5015,3035,9051 - 5516,1039,1056 - 6017,3042,30</table>
+
+text[[78, 316, 550, 330]]
+* Als Eintrittsalter gilt der Unterschied an Jahren zwischen dem Geburtsjahr und dem 
+
+text[[78, 330, 260, 344]]
+Jahr des Versicherungsbeginns. 
+
+sub_title[[44, 370, 144, 387]]
+15. Aufgabe 
+
+text[[44, 388, 647, 404]]
+Um wie viel € pro Jahr ist für Frau Klein der Tarif Zahn/Privat günstiger als der Tarif Zahn/Komfort? 
+
+table[[44, 412, 950, 551]]
+<table>

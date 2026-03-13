@@ -1,0 +1,113 @@
+sub_title[[45, 66, 135, 82]]
+## 4. Aufgabe 
+
+text[[45, 83, 541, 99]]
+Prüfen Sie, was Frau Fröhlich für eine rechtswirksame Kündigung angeben muss! 
+
+text[[51, 99, 220, 114]]
+1. Den Ausbildungsbeginn 
+
+text[[51, 114, 346, 129]]
+2. Den bisher in Anspruch genommenen Urlaub 
+
+text[[51, 128, 250, 143]]
+3. Den neuen Ausbildungsberuf 
+
+text[[51, 142, 225, 157]]
+4. Den Kündigungsgrund 
+
+text[[51, 156, 219, 171]]
+5. Die Dauer der Probezeit 
+
+sub_title[[45, 187, 135, 203]]
+## 5. Aufgabe 
+
+text[[45, 204, 526, 220]]
+Frau Fröhlich beantragt nach ihrer Kündigung ein qualifiziertes Arbeitszeugnis. 
+
+text[[45, 219, 770, 234]]
+Bestimmen Sie die 2 Angaben, die ein qualifiziertes Arbeitszeugnis von einem einfachen Arbeitszeugnis unterscheiden! 
+
+text[[51, 234, 415, 250]]
+1. „Frau Klara Fröhlich, geboren am 18. Januar 2002, …“ 
+
+text[[51, 249, 270, 264]]
+2. „…wohnhaft in Neustadt, …“ 
+
+text[[51, 263, 666, 279]]
+3. „… wurde vom 1. September 2018 bis zum … in unserem Hause zur Hotelfachfrau ausgebildet.“ 
+
+text[[51, 278, 570, 293]]
+4. „Frau Fröhlich erledigte die ihr übertragenen Aufgaben zu unserer Zufriedenheit.“ 
+
+text[[51, 292, 315, 307]]
+5. „Ihr Verhalten war stets einwandfrei.“ 
+
+text[[51, 306, 648, 321]]
+6. „Hotel Mayer GmbH, Neustadt, den … 2020, Unterschrift: Robert Hartmann, Geschäftsführer“ 
+
+sub_title[[45, 337, 135, 353]]
+## 6. Aufgabe 
+
+text[[45, 354, 707, 370]]
+Frau Fröhlich ist mit dem ausgestellten Arbeitszeugnis nicht einverstanden und fordert Nachbesserungen. 
+
+text[[45, 368, 721, 383]]
+Die Gespräche mit ihrem Ausbildungsbetrieb führen jedoch zu keiner Einigung. Letztendlich möchte sie klagen. 
+
+text[[45, 382, 285, 396]]
+Benennen Sie das zuständige Gericht! 
+
+text[[51, 396, 160, 411]]
+1. Arbeitsgericht 
+
+text[[51, 410, 152, 425]]
+2. Amtsgericht 
+
+text[[51, 424, 152, 439]]
+3. Landgericht 
+
+text[[51, 438, 152, 453]]
+4. Sozialgericht 
+
+text[[51, 452, 193, 467]]
+5. Verwaltungsgericht 
+
+sub_title[[45, 483, 135, 499]]
+## 7. Aufgabe 
+
+text[[45, 500, 735, 515]]
+Für Ihre Branche wurde ein neuer Tarifvertrag abgeschlossen. Es wurde eine Laufzeit von 12 Monaten vereinbart. 
+
+text[[45, 514, 320, 528]]
+Welche Bedeutung hat diese Vereinbarung? 
+
+text[[51, 528, 400, 544]]
+1. Der Tarifvertrag endet automatisch nach 12 Monaten. 
+
+text[[51, 543, 657, 558]]
+2. Nur wenn beide Tarifparteien den Tarifvertrag gemeinsam kündigen, endet er nach 12 Monaten. 
+
+text[[51, 557, 530, 573]]
+3. Jede Tarifpartei kann den Tarifvertrag nach 12 Monaten einseitig kündigen. 
+
+text[[51, 571, 722, 587]]
+4. Der Tarifvertrag kann nur vom Bundesminister für Arbeit und Soziales nach 12 Monaten gekündigt werden. 
+
+text[[51, 586, 674, 601]]
+5. Wenn der Tarifvertrag nicht gekündigt wird, verlängert er sich automatisch um weitere 12 Monate. 
+
+sub_title[[45, 616, 135, 632]]
+## 8. Aufgabe 
+
+text[[45, 633, 760, 649]]
+Sie wurden befördert und erhalten Ihre monatliche Entgeltabrechnung, die nachstehend auszugsweise abgebildet ist: 
+
+table[[45, 663, 550, 735]]
+<table>Bruttoentgelt2.500,00 €Lohnsteuer300,58 €Solidaritätszuschlag16,53 €Arbeitnehmeranteil zur gesetzlichen Sozialversicherung insgesamt512,50 €Auszahlungsbetrag................</table>
+
+text[[45, 750, 308, 766]]
+Ermitteln Sie den Auszahlungsbetrag in €! 
+
+table[[45, 776, 951, 913]]
+<table>

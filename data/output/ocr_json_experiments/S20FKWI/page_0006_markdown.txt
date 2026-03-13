@@ -1,0 +1,86 @@
+sub_title[[45, 66, 147, 82]]
+## 21. Aufgabe 
+
+text[[45, 83, 927, 99]]
+Welche 3 Informationen kann der Ausbildungsbetrieb den „elektronischen Lohnsteuerabzugsmerkmalen (ELStAM)“ unter anderem entnehmen? 
+
+text[[51, 99, 209, 113]]
+1. Die Lohnsteuerklasse 
+
+text[[51, 113, 273, 128]]
+2. Die Anzahl der Kinderfreibeträge 
+
+text[[51, 127, 377, 142]]
+3. Bei welcher Krankenkasse Herr Groß versichert ist 
+
+text[[51, 141, 360, 156]]
+4. Bei welcher Bank Herr Groß ein Girokonto hat 
+
+text[[51, 156, 323, 170]]
+5. Ob Herr Groß noch bei den Eltern wohnt 
+
+text[[51, 170, 315, 185]]
+6. Ob Herr Groß kirchensteuerpflichtig ist 
+
+sub_title[[45, 201, 147, 216]]
+## 22. Aufgabe 
+
+text[[45, 217, 800, 232]]
+Herr Groß erhält von seinem Ausbilder eine Abmahnung. Da er damit nicht einverstanden ist, möchte er dagegen vorgehen. 
+
+text[[45, 231, 608, 246]]
+Nennen Sie die gemäß Berufsbildungsgesetz zuständige Stelle, an die er sich wenden kann! 
+
+text[[51, 246, 256, 261]]
+1. Die Schlichtungsstelle der IHK 
+
+text[[51, 261, 180, 276]]
+2. Das Amtsgericht 
+
+text[[51, 276, 210, 290]]
+3. Die Agentur für Arbeit 
+
+text[[51, 290, 256, 305]]
+4. Die Gewerbeaufsichtsbehörde 
+
+text[[51, 305, 180, 319]]
+5. Das Sozialgericht 
+
+sub_title[[45, 333, 312, 349]]
+## Situation zur 23. und 24. Aufgabe 
+
+text[[45, 349, 950, 365]]
+Der 16-jährige Christian Baum ist Auszubildender in der Hotel Mayer GmbH. Herr Baum erhält den folgenden Dienstplan für die 19. Kalenderwoche: 
+
+table[[58, 370, 357, 492]]
+<table><td colspan="2">Dienstplan für Christian BaumWochentagSchichtMontag07:00 bis 16:00 UhrDienstag08:00 bis 17:00 UhrMittwoch08:00 bis 17:00 UhrDonnerstag10:00 bis 19:00 UhrFreitag???SamstagFreiSonntagFrei</table>
+
+sub_title[[45, 516, 147, 532]]
+## 23. Aufgabe 
+
+text[[45, 533, 549, 549]]
+Wie viele Minuten Ruhepause(n) muss Herr Baum am Montag mindestens haben? 
+
+sub_title[[45, 564, 147, 580]]
+## 24. Aufgabe 
+
+text[[45, 582, 450, 597]]
+Wann darf Herr Baum am Freitag frühestens beschäftigt werden? 
+
+text[[45, 596, 521, 611]]
+Tragen Sie die Uhrzeit (Std.:Min.) in die Kästchen auf dem Lösungsbogen ein! 
+
+sub_title[[45, 625, 147, 641]]
+## 25. Aufgabe 
+
+text[[45, 643, 844, 658]]
+Die Freunde Jürgen Sommer und Matthias Winter ziehen nach ihrer Ausbildung nach Neustadt und machen sich dort selbstständig. 
+
+text[[45, 657, 680, 672]]
+Sie wählen die Rechtsform der GmbH. Herr Winter bringt eine Einlage von 10.000,00 € in die GmbH ein. 
+
+text[[45, 672, 910, 699]]
+Wie viel € muss Herr Sommer als Einlage einbringen, wenn die GmbH mit dem gesetzlich vorgeschriebenen Mindest-Stammkapital gegründet werden soll? 
+
+table[[45, 710, 950, 848]]
+<table>

@@ -1,0 +1,39 @@
+sub_title[[45, 66, 305, 83]]
+Situation zur 13. bis 17. Aufgabe 
+
+text[[45, 82, 940, 111]]
+Nach dem Bestehen der Abschlussprüfung werden Sie in ein festes Arbeitsverhältnis bei der Hotel GmbH übernommen. Sie sind 20 Jahre alt, ledig und kinderlos. Sie erhalten Ihre erste Entgeltabrechnung als „ausgelernte“ Kraft. Die Entgeltabrechnung ist nachstehend auszugsweise abgebildet. 
+
+table[[45, 118, 504, 350]]
+<table>Lohnart€Steuerpflichtiges Bruttoentgelt1.820,00Gesetzliche Abzüge ArbeitnehmerLohnsteuer146,83Solidaritätszuschlag8,07Krankenversicherung152,88Pflegeversicherung27,76Rentenversicherung?Arbeitslosenversicherung22,75ÜberweisungsbetragGutschrift auf Konto IBAN DE49 5005 0201 0004 8873 50bei Frankfurter Sparkasse Frankfurt/Main</table>
+
+sub_title[[45, 361, 146, 378]]
+13. Aufgabe 
+
+text[[45, 378, 490, 395]]
+Wonach richtet sich unter anderem die Steuerklasse, der Sie angehören? 
+
+text[[51, 395, 201, 410]]
+1. Nach dem Wohnort 
+
+text[[51, 410, 223, 424]]
+2. Nach dem Familienstand 
+
+text[[51, 423, 308, 439]]
+3. Nach der Branche, in der Sie tätig sind 
+
+text[[51, 438, 207, 453]]
+4. Nach dem Geschlecht 
+
+text[[51, 453, 168, 467]]
+5. Nach dem Alter 
+
+sub_title[[45, 482, 146, 499]]
+14. Aufgabe 
+
+text[[45, 498, 860, 527]]
+Von Ihrem steuerpflichtigen Bruttoentgelt werden Ihnen monatlich 9,3 % als Beitrag zur gesetzlichen Rentenversicherung abgezogen.
+Ermitteln Sie diesen Arbeitnehmer-Beitrag in €! 
+
+table[[45, 535, 951, 673]]
+<table>

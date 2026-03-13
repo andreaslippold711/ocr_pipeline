@@ -1,0 +1,119 @@
+sub_title[[45, 64, 145, 80]]
+## 27. Aufgabe 
+
+text[[45, 81, 460, 96]]
+Sie sind beauftragt, für die Hotel GmbH ein Fernsehgerät zu kaufen. 
+
+text[[45, 97, 430, 112]]
+In welchem Fall handelt es sich um ein verbindliches Angebot? 
+
+text[[50, 112, 515, 128]]
+1. Bei einem telefonischen Angebot des Geschäftsführers der Elektro GmbH 
+
+text[[50, 127, 510, 142]]
+2. Bei einem Inserat in einer Fachzeitschrift mit Preisangabe und Lieferzeit 
+
+text[[50, 141, 535, 157]]
+3. Bei einem Fernsehgerät, das im Schaufenster mit Preisangabe ausgestellt ist 
+
+text[[50, 156, 450, 171]]
+4. Bei einem Fernsehgerät, das in einem Katalog angeboten wird 
+
+text[[50, 170, 460, 186]]
+5. Bei einem Fernsehgerät, das auf einer Fachmesse ausgestellt ist 
+
+sub_title[[45, 201, 145, 216]]
+## 28. Aufgabe 
+
+text[[45, 217, 949, 258]]
+Um welche Vertragsarten handelt es sich jeweils in den folgenden Fällen? Ordnen Sie zu, indem Sie die Kennziffern der 4 Fälle in die Kästchen neben den 4 Vertragsarten eintragen! Übertragen Sie anschließend Ihre senkrecht angeordneten Lösungsziffern in dieser Reihenfolge von links nach rechts in den Lösungsbogen! 
+
+sub_title[[45, 259, 85, 273]]
+### Fälle 
+
+text[[50, 275, 580, 291]]
+1. Herr Petersen wird von der Gärtnerei Hofer GmbH als Gärtner in Vollzeit eingestellt. 
+
+text[[50, 290, 580, 319]]
+2. Eine Brauerei überlässt einem Gastwirt gegen Entgelt eine eingerichtete Gaststätte zur gewerblichen Nutzung. 
+
+text[[50, 317, 640, 333]]
+3. Sie werfen 1,50 € in Münzen in einen Automaten und erhalten eine Packung Gummibärchen. 
+
+text[[50, 331, 655, 361]]
+4. Frau Schwarz nimmt einen Kredit in Höhe von 5.000,00 € bei der Bank auf. Sie zahlt den Betrag zuzüglich Zinsen in 10 Monatsraten zurück. 
+
+sub_title[[684, 260, 787, 275]]
+### Vertragsarten 
+
+table[[684, 280, 951, 394]]
+<table>PachtvertragArbeitsvertragDarlehensvertragKaufvertrag</table>
+
+sub_title[[45, 409, 310, 425]]
+### Situation zur 29. und 30. Aufgabe 
+
+text[[45, 425, 390, 440]]
+Sie möchten mit zwei Freunden ein Restaurant eröffnen. 
+
+sub_title[[45, 454, 145, 470]]
+## 29. Aufgabe 
+
+text[[45, 471, 510, 487]]
+Sie planen eine Gesellschaft mit beschränkter Haftung (GmbH) zu gründen. 
+
+text[[45, 485, 510, 500]]
+Geben Sie das gesetzliche Mindestkapital für die Gründung einer GmbH an! 
+
+text[[50, 500, 160, 515]]
+1. 5.000,00 € 
+
+text[[50, 514, 160, 529]]
+2. 25.000,00 € 
+
+text[[50, 528, 160, 543]]
+3. 50.000,00 € 
+
+text[[50, 542, 160, 557]]
+4. 100.000,00 € 
+
+text[[50, 556, 326, 572]]
+5. Es ist kein Mindestkapital vorgeschrieben. 
+
+sub_title[[45, 587, 145, 603]]
+## 30. Aufgabe 
+
+text[[45, 604, 565, 620]]
+Sie möchten den Energieverbrauch in Ihrem Restaurant so gering wie möglich halten. 
+
+text[[45, 618, 320, 634]]
+Wählen Sie eine geeignete Maßnahme aus! 
+
+text[[50, 633, 270, 649]]
+1. Verwendung von Recyclingpapier 
+
+text[[50, 647, 355, 663]]
+2. Rückgabe von leeren Batterien an den Händler 
+
+text[[50, 661, 629, 677]]
+3. Ersatz der alten Fenster durch Fenster mit Dreifachverglasung, um die Heizkosten zu senken 
+
+text[[50, 676, 470, 691]]
+4. Toilettenspülung mit Regenwasser statt mit Trinkwasser betreiben 
+
+text[[50, 690, 512, 706]]
+5. Bevorzugung von saisonalen Produkten aus inländischem Freilandanbau 
+
+sub_title[[45, 880, 425, 896]]
+## PRÜFUNGSZEIT – NICHT BESTANDTEIL DER PRÜFUNG! 
+
+text[[45, 898, 639, 914]]
+Wie beurteilen Sie nach der Bearbeitung der Aufgaben die zur Verfügung stehende Prüfungszeit? 
+
+text[[50, 914, 250, 929]]
+1. Sie hätte kürzer sein können. 
+
+text[[50, 928, 208, 943]]
+2. Sie war angemessen. 
+
+text[[50, 942, 250, 958]]
+3. Sie hätte länger sein müssen.

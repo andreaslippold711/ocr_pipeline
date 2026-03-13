@@ -1,0 +1,83 @@
+sub_title[[46, 66, 144, 82]]
+## 17. Aufgabe 
+
+text[[46, 84, 585, 98]]
+In der Entgeltabrechnung ist kein Beitrag zur gesetzlichen Unfallversicherung aufgeführt. 
+
+text[[46, 97, 410, 111]]
+Wer zahlt die Beiträge zur gesetzlichen Unfallversicherung? 
+
+text[[51, 112, 285, 126]]
+1. Die Industrie- und Handelskammer 
+
+text[[51, 127, 255, 141]]
+2. Die Gewerbeaufsichtsbehörde 
+
+text[[51, 141, 206, 155]]
+3. Nur der Arbeitnehmer 
+
+text[[51, 156, 193, 170]]
+4. Nur der Arbeitgeber 
+
+text[[51, 170, 336, 185]]
+5. Arbeitgeber und Arbeitnehmer je zur Hälfte 
+
+sub_title[[46, 198, 304, 214]]
+## Situation zur 18. bis 21. Aufgabe 
+
+text[[46, 214, 841, 242]]
+Frau Roth ist Mitarbeiterin in der Personalabteilung der Hotel GmbH. Der Betrieb sucht zum 01.06.2019 einen neuen Hausmeister, Probezeit 3 Monate, monatliches Bruttoentgelt 1.820,00 €. Die Stelle soll extern ausgeschrieben werden. 
+
+sub_title[[46, 255, 144, 271]]
+## 18. Aufgabe 
+
+text[[46, 272, 941, 312]]
+Bringen Sie die folgenden Arbeitsschritte von Frau Roth in die richtige Reihenfolge, indem Sie die Ziffern 1 bis 5 in die Kästchen neben den Arbeits- schritten eintragen! Übertragen Sie anschließend Ihre senkrecht angeordneten Lösungsziffern in dieser Reihenfolge von links nach rechts in den Lösungsbogen! 
+
+text[[46, 325, 353, 341]]
+Frau Roth prüft die eingegangenen Bewerbungen. 
+
+text[[46, 354, 639, 369]]
+Frau Roth führt Vorstellungsgespräche durch und bietet dem Bewerber Herrn Kunze die Stelle an. 
+
+text[[46, 382, 280, 397]]
+Frau Roth gibt eine Stellenanzeige auf. 
+
+text[[46, 412, 866, 427]]
+Frau Roth und Herr Kunze unterschreiben den Arbeitsvertrag. Es werden die in der obigen Situation genannten Konditionen vereinbart. 
+
+text[[46, 441, 444, 456]]
+Frau Roth lädt geeignete Bewerber zum Vorstellungsgespräch ein. 
+
+sub_title[[46, 480, 144, 496]]
+## 19. Aufgabe 
+
+text[[46, 499, 544, 513]]
+Die Hotel GmbH zahlt als Arbeitgeber gesetzliche und freiwillige Sozialleistungen. 
+
+text[[46, 512, 440, 527]]
+Welche Leistung ist eine freiwillige Leistung des Arbeitgebers? 
+
+text[[51, 528, 355, 543]]
+1. Beiträge zur gesetzlichen Krankenversicherung 
+
+text[[51, 543, 333, 557]]
+2. Beiträge zur betrieblichen Altersversorgung 
+
+text[[51, 557, 340, 571]]
+3. Beiträge zur gesetzlichen Rentenversicherung 
+
+text[[51, 571, 465, 585]]
+4. Entgeltfortzahlung bei vom Arzt bescheinigter Arbeitsunfähigkeit 
+
+text[[51, 585, 336, 600]]
+5. Beiträge zur gesetzlichen Pflegeversicherung 
+
+sub_title[[46, 615, 144, 631]]
+## 20. Aufgabe 
+
+text[[46, 633, 916, 661]]
+Im ersten Monat verdient der neue Hausmeister Herr Kunze 1.820,00 € brutto. Er arbeitet in dem Monat an 22 Arbeitstagen jeweils 8 Stunden. Ermitteln Sie, wie viel € Herr Kunze pro Arbeitsstunde brutto verdient! 
+
+table[[46, 672, 950, 793]]
+<table>

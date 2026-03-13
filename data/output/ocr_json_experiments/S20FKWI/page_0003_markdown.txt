@@ -1,0 +1,134 @@
+sub_title[[45, 66, 293, 83]]
+## Situation zur 9. bis 11. Aufgabe 
+
+text[[45, 83, 950, 111]]
+Frau Grimm, 22 Jahre alt, ist Restaurantfachfrau in der Hotel Mayer GmbH. Fünf Monate nach ihrem Eintritt in die Hotel Mayer GmbH finden in dem Betrieb Betriebsratswahlen statt. Frau Grimm informiert sich über Wahl und Aufgaben des Betriebsrates. 
+
+sub_title[[45, 125, 135, 141]]
+## 9. Aufgabe 
+
+text[[45, 143, 472, 159]]
+Prüfen Sie, ob Frau Grimm sich in den Betriebsrat wählen lassen darf! 
+
+text[[50, 159, 275, 174]]
+1. Ja, weil Frau Grimm volljährig ist 
+
+text[[50, 173, 452, 189]]
+2. Ja, weil Frau Grimm eine abgeschlossene Berufsausbildung hat 
+
+text[[50, 188, 415, 203]]
+3. Ja, weil jeder Arbeitnehmer das aktive Wahlrecht besitzt 
+
+text[[50, 202, 537, 218]]
+4. Nein, weil Frau Grimm noch nicht lange genug in dem Betrieb beschäftigt ist 
+
+text[[50, 216, 400, 232]]
+5. Nein, weil Frau Grimm kein Gewerkschaftsmitglied ist 
+
+text[[50, 230, 699, 247]]
+6. Nein, weil Frau Grimm sich zuerst für die Jugend- und Auszubildendenvertretung zur Wahl stellen muss 
+
+sub_title[[45, 261, 145, 278]]
+## 10. Aufgabe 
+
+text[[45, 278, 512, 295]]
+Welche Interessen vertritt der Betriebsrat gemäß Betriebsverfassungsgesetz? 
+
+text[[50, 295, 269, 310]]
+1. Die Interessen der Arbeitgeber 
+
+text[[50, 309, 270, 324]]
+2. Die Interessen der Arbeitnehmer 
+
+text[[50, 323, 325, 339]]
+3. Die Interessen der leitenden Angestellten 
+
+text[[50, 338, 280, 353]]
+4. Die Interessen der Gewerkschaft 
+
+text[[50, 352, 340, 368]]
+5. Die Interessen der Bundesagentur für Arbeit 
+
+sub_title[[45, 379, 145, 396]]
+## 11. Aufgabe 
+
+text[[45, 396, 944, 423]]
+Frau Horvath, 28 Jahre alt, arbeitet seit 01.03.2020 in der Hotel Mayer GmbH, Probezeit 6 Monate. Am 20.04.2020 teilt sie ihrem Arbeitgeber mit, dass sie im 3. Monat schwanger ist. Sie wendet sich an den Betriebsrat. 
+
+text[[45, 421, 339, 437]]
+Welche Information des Betriebsrates ist richtig? 
+
+text[[50, 436, 627, 453]]
+1. Frau Horvath kann nur mit Zustimmung der Gleichstellungsbeauftragten gekündigt werden. 
+
+text[[50, 451, 928, 467]]
+2. Frau Horvath kann fristlos gekündigt werden, weil sie im Vorstellungsgespräch die Frage nach einer möglichen Schwangerschaft verneint hat. 
+
+text[[50, 465, 605, 481]]
+3. Frau Horvath kann fristlos gekündigt werden, da sie sich noch in der Probezeit befindet. 
+
+text[[50, 479, 475, 495]]
+4. Frau Horvath kann fristgerecht zum 30.06.2020 gekündigt werden. 
+
+text[[50, 494, 736, 510]]
+5. Frau Horvath kann nicht ordentlich gekündigt werden, weil für sie jetzt ein besonderer Kündigungsschutz gilt. 
+
+sub_title[[45, 522, 303, 540]]
+## Situation zur 12. bis 14. Aufgabe 
+
+text[[45, 539, 920, 567]]
+Ihr Kollege Herr Binz ist 43 Jahre alt und seit 18 Jahren in dem Betrieb beschäftigt. Am 31.03.2020 hat Herr Binz einen Unfall auf dem direkten Weg zur Arbeit. 
+
+sub_title[[45, 579, 145, 595]]
+## 12. Aufgabe 
+
+text[[45, 597, 303, 612]]
+Herr Binz hat sich bei dem Unfall verletzt. 
+
+text[[45, 610, 428, 626]]
+Welche Versicherung kommt letztlich für seine Heilkosten auf? 
+
+text[[50, 625, 299, 641]]
+1. Die gesetzliche Krankenversicherung 
+
+text[[50, 640, 270, 656]]
+2. Die private Krankenversicherung 
+
+text[[50, 654, 280, 670]]
+3. Die gesetzliche Unfallversicherung 
+
+text[[50, 668, 255, 684]]
+4. Die private Unfallversicherung 
+
+text[[50, 683, 260, 699]]
+5. Die private Lebensversicherung 
+
+sub_title[[45, 713, 145, 730]]
+## 13. Aufgabe 
+
+text[[45, 730, 645, 747]]
+Geben Sie an, für wie viele Wochen Herr Binz maximal Entgeltfortzahlung vom Arbeitgeber erhält! 
+
+sub_title[[45, 760, 145, 777]]
+## 14. Aufgabe 
+
+text[[45, 778, 465, 794]]
+Herr Binz wird für insgesamt 10 Wochen arbeitsunfähig geschrieben. 
+
+text[[45, 792, 905, 820]]
+Im Anschluss an die Entgeltfortzahlung durch seinen Arbeitgeber bekommt er weiterhin Leistungen zur Finanzierung seines Lebensunterhalts. Welche Leistung würde er aufgrund des Unfalls von der gesetzlichen Sozialversicherung bekommen? 
+
+text[[50, 819, 171, 834]]
+1. Kurzarbeitergeld 
+
+text[[50, 833, 171, 848]]
+2. Schmerzensgeld 
+
+text[[50, 847, 161, 863]]
+3. Verletztengeld 
+
+text[[50, 861, 137, 877]]
+4. Wegegeld 
+
+text[[50, 876, 137, 891]]
+5. Kindergeld

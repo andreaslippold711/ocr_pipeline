@@ -1,0 +1,125 @@
+sub_title[[45, 67, 135, 84]]
+## 7. Aufgabe 
+
+text[[45, 85, 940, 112]]
+Im 1. Ausbildungsjahr hat Petra Schmitt einmal wöchentlich Berufsschulunterricht. An einem Berufsschultag hat Petra Schmitt ausnahmsweise von 07:45 bis 12:50 Uhr 6 Stunden à 45 Minuten Berufsschulunterricht. 
+
+text[[45, 110, 512, 125]]
+Welche Folge ergibt sich daraus für den Ausbildungsbetrieb an diesem Tag? 
+
+text[[50, 125, 430, 140]]
+1. Er darf Frau Schmitt an dem Tag nicht mehr beschäftigen. 
+
+text[[50, 140, 472, 155]]
+2. Er darf Frau Schmitt an dem Tag noch 2 Zeitstunden beschäftigen. 
+
+text[[50, 154, 744, 170]]
+3. Er darf Frau Schmitt an dem Tag noch 2 Zeitstunden abzüglich der Fahrt zum Ausbildungsbetrieb beschäftigen. 
+
+text[[50, 169, 485, 184]]
+4. Er darf Frau Schmitt an dem Tag noch 3,5 Zeitstunden beschäftigen. 
+
+text[[50, 183, 443, 198]]
+5. Er darf Frau Schmitt für den Tag 2 Minusstunden berechnen. 
+
+sub_title[[45, 213, 135, 229]]
+## 8. Aufgabe 
+
+text[[45, 231, 592, 246]]
+Im 1. Ausbildungsjahr beginnt die Ausbildung im Betrieb für Petra Schmitt um 09:00 Uhr. 
+
+text[[45, 246, 707, 274]]
+Wann muss die 1. Ruhepause für Petra Schmitt spätestens beginnen (siehe abgebildeten Gesetzesauszug!)?
+Tragen Sie die Uhrzeit (Std.:Min.) in die Kästchen auf dem Lösungsbogen ein! 
+
+sub_title[[55, 284, 368, 300]]
+### Auszug aus dem Jugendarbeitsschutzgesetz 
+
+sub_title[[55, 309, 317, 325]]
+#### § 11 Ruhepausen, Aufenthaltsräume 
+
+text[[55, 334, 765, 362]]
+(1) Jugendlichen müssen im Voraus feststehende Ruhepausen von angemessener Dauer gewährt werden. Die Ruhepausen müssen mindestens betragen 
+
+text[[55, 360, 562, 375]]
+1. 30 Minuten bei einer Arbeitszeit von mehr als viereinhalb bis zu sechs Stunden, 
+
+text[[55, 373, 451, 388]]
+2. 60 Minuten bei einer Arbeitszeit von mehr als sechs Stunden. 
+
+text[[55, 386, 540, 401]]
+Als Ruhepause gilt nur eine Arbeitsunterbrechung von mindestens 15 Minuten. 
+
+text[[55, 399, 760, 437]]
+(2) Die Ruhepausen müssen in angemessener zeitlicher Lage gewährt werden, frühestens eine Stunde nach Beginn und spätestens eine Stunde vor Ende der Arbeitszeit. Länger als viereinhalb Stunden hintereinander dürfen Jugendliche nicht ohne Ruhepause beschäftigt werden. (....) 
+
+sub_title[[45, 459, 135, 475]]
+## 9. Aufgabe 
+
+text[[45, 476, 933, 504]]
+Die Auszubildende Frau Müller, 18 Jahre alt, muss Tätigkeiten verrichten, die nach ihrer Meinung im betrieblichen Ausbildungsplan nicht vorgesehen sind. Sie möchte sich bei der für die betriebliche Ausbildung zuständigen Stelle beschweren. 
+
+text[[45, 502, 692, 517]]
+An welche für die betriebliche Ausbildung zuständige Stelle kann sich Frau Müller in diesem Fall wenden? 
+
+text[[50, 517, 456, 532]]
+1. An die Berufsgenossenschaft 
+4. An die Berufsschule 
+
+text[[50, 531, 584, 547]]
+2. An die Gewerbeaufsichtsbehörde 
+5. An die Industrie- und Handelskammer 
+
+text[[50, 546, 228, 561]]
+3. An die Agentur für Arbeit 
+
+sub_title[[45, 576, 145, 593]]
+## 10. Aufgabe 
+
+text[[45, 594, 911, 636]]
+Herr Rödel ist seit 01.05.2018 bei der Hotel GmbH beschäftigt. Heute kündigt die Hotel GmbH Herrn Rödel. Herr Rödel hält die Kündigung für ungerechtfertigt. Die Hotel GmbH verweigert jedes weitere Gespräch. Herr Rödel möchte die Angelegenheit daher gerichtlich klären lassen. Geben Sie das zuständige Gericht an! 
+
+text[[50, 636, 155, 651]]
+1. Sozialgericht 
+
+text[[50, 650, 160, 666]]
+2. Arbeitsgericht 
+
+text[[50, 665, 147, 680]]
+3. Amtsgericht 
+
+text[[50, 679, 147, 694]]
+4. Landgericht 
+
+text[[50, 693, 230, 708]]
+5. Bundesverfassungsgericht 
+
+sub_title[[45, 723, 145, 739]]
+## 11. Aufgabe 
+
+text[[45, 741, 925, 769]]
+Am 28.11.2019 geht die Kündigung des Arbeitsverhältnisses von Roland Kittner im Personalbüro der Hotel GmbH ein. Herr Kittner ist seit einem Jahr bei der Hotel GmbH beschäftigt. Es gilt die gesetzliche Kündigungsfrist. 
+
+text[[45, 768, 715, 784]]
+Prüfen Sie anhand des abgebildeten Gesetzesauszugs, mit Ablauf welchen Tages das Arbeitsverhältnis endet! 
+
+text[[45, 782, 533, 798]]
+Tragen Sie das Datum (TT.MM.JJJJ) in die Kästchen auf dem Lösungsbogen ein! 
+
+sub_title[[55, 807, 210, 823]]
+### Auszug aus dem BGB 
+
+sub_title[[55, 826, 408, 842]]
+#### § 622 Kündigungsfristen bei Arbeitsverhältnissen 
+
+text[[55, 846, 780, 875]]
+(1) Das Arbeitsverhältnis eines Arbeiters oder eines Angestellten (Arbeitnehmers) kann mit einer Frist von vier Wochen zum Fünfzehnten oder zum Ende eines Kalendermonats gekündigt werden. (....) 
+
+sub_title[[45, 895, 145, 911]]
+## 12. Aufgabe 
+
+text[[45, 913, 696, 928]]
+Die Mitarbeiterin Sabrina Jensen ist schwanger und erkundigt sich nach der Schutzfrist vor der Entbindung. 
+
+text[[45, 927, 857, 943]]
+Geben Sie an, wie viele Wochen die Schutzfrist vor dem errechneten Geburtstermin nach dem Mutterschutzgesetz (MuSchG) beträgt!

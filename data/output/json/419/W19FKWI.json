@@ -1,0 +1,631 @@
+{
+  "metainformationen_pruefungsbogen": {
+    "Beruf": "Fachübergreifend",
+    "Prüfungstermin": "Winter 2019",
+    "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+    "PruefungsCode": "W19FKWI"
+  },
+  "aufgaben": [
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 1,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Sie sind Mitarbeiter/Mitarbeiterin der Hotel Maxi GmbH. Sie beziehen bisher ein monatliches Bruttoentgelt von 2.000,00 €.\nAb November 2019 erhalten Sie eine Entgelterhöhung um 2,5 %. Dazu haben Sie folgende Aufstellung angefertigt:\n\n|Col1|Alt €|Neu (ab November 2019) €|\n|---|---|---|\n|Bruttoentgelt|2.000,00|...........|\n|Lohnsteuer|185,83|196,91|\n|Solidaritätszuschlag|10,22|10,83|\n|20,5 % Arbeitnehmerbeiträge zur gesetzlichen Sozialversicherung|410,00|...........|\n|Nettoentgelt|1.393,95|...........|",
+        "Abbildungstext": "",
+        "Aufgabentext": "Ermitteln Sie Ihr neues Bruttoentgelt für November 2019!",
+        "Antwortalternativen": []
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 2,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Sie sind Mitarbeiter/Mitarbeiterin der Hotel Maxi GmbH. Sie beziehen bisher ein monatliches Bruttoentgelt von 2.000,00 €.\nAb November 2019 erhalten Sie eine Entgelterhöhung um 2,5 %. Dazu haben Sie folgende Aufstellung angefertigt:\n\n|Col1|Alt €|Neu (ab November 2019) €|\n|---|---|---|\n|Bruttoentgelt|2.000,00|...........|\n|Lohnsteuer|185,83|196,91|\n|Solidaritätszuschlag|10,22|10,83|\n|20,5 % Arbeitnehmerbeiträge zur gesetzlichen Sozialversicherung|410,00|...........|\n|Nettoentgelt|1.393,95|...........|",
+        "Abbildungstext": "",
+        "Aufgabentext": "Was wird bei der Berechnung Ihrer Lohnsteuer in € herangezogen?",
+        "Antwortalternativen": [
+          "1. Die Lohnsteuerklasse",
+          "2. Das Nettoentgelt",
+          "3. Die Zinsen auf Ihrem Sparkonto",
+          "4. Das Bundesland, in dem Sie arbeiten",
+          "5. Das Bundesland, in dem Sie wohnen"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 3,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Sie sind Mitarbeiter/Mitarbeiterin der Hotel Maxi GmbH. Sie beziehen bisher ein monatliches Bruttoentgelt von 2.000,00 €.\nAb November 2019 erhalten Sie eine Entgelterhöhung um 2,5 %. Dazu haben Sie folgende Aufstellung angefertigt:\n\n|Col1|Alt €|Neu (ab November 2019) €|\n|---|---|---|\n|Bruttoentgelt|2.000,00|...........|\n|Lohnsteuer|185,83|196,91|\n|Solidaritätszuschlag|10,22|10,83|\n|20,5 % Arbeitnehmerbeiträge zur gesetzlichen Sozialversicherung|410,00|...........|\n|Nettoentgelt|1.393,95|...........|",
+        "Abbildungstext": "",
+        "Aufgabentext": "In dem Arbeitnehmeranteil zur Sozialversicherung sind unter anderem Beiträge zur gesetzlichen Krankenversicherung enthalten.\nWelche Leistung erhalten Sie von der gesetzlichen Krankenversicherung auf jeden Fall?",
+        "Antwortalternativen": [
+          "1. Hinterbliebenenrente",
+          "2. Schmerzensgeld infolge eines Autounfalls",
+          "3. Übernahme der Kosten für ein ausdrücklich gewünschtes Einzelzimmer im Krankenhaus",
+          "4. Übernahme der Kosten für eine Blinddarm-Operation",
+          "5. Übernahme der Kosten für die Reha-Behandlung nach einem Arbeitsunfall"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 4,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Sie sind Mitarbeiter/Mitarbeiterin der Hotel Maxi GmbH. Sie beziehen bisher ein monatliches Bruttoentgelt von 2.000,00 €.\nAb November 2019 erhalten Sie eine Entgelterhöhung um 2,5 %. Dazu haben Sie folgende Aufstellung angefertigt:\n\n|Col1|Alt €|Neu (ab November 2019) €|\n|---|---|---|\n|Bruttoentgelt|2.000,00|...........|\n|Lohnsteuer|185,83|196,91|\n|Solidaritätszuschlag|10,22|10,83|\n|20,5 % Arbeitnehmerbeiträge zur gesetzlichen Sozialversicherung|410,00|...........|\n|Nettoentgelt|1.393,95|...........|",
+        "Abbildungstext": "",
+        "Aufgabentext": "Für welche weiteren gesetzlichen Sozialversicherungen wird Ihnen ein Arbeitnehmerbeitrag vom Bruttoentgelt abgezogen?",
+        "Antwortalternativen": [
+          "1. Rentenversicherung und Unfallversicherung",
+          "2. Unfallversicherung und Pflegeversicherung",
+          "3. Pflegeversicherung und Arbeitslosenversicherung",
+          "4. Arbeitslosenversicherung und Haftpflichtversicherung",
+          "5. Haftpflichtversicherung und Rechtsschutzversicherung"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 5,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Sie sind Mitarbeiter/Mitarbeiterin der Hotel Maxi GmbH. Sie beziehen bisher ein monatliches Bruttoentgelt von 2.000,00 €.\nAb November 2019 erhalten Sie eine Entgelterhöhung um 2,5 %. Dazu haben Sie folgende Aufstellung angefertigt:\n\n|Col1|Alt €|Neu (ab November 2019) €|\n|---|---|---|\n|Bruttoentgelt|2.000,00|...........|\n|Lohnsteuer|185,83|196,91|\n|Solidaritätszuschlag|10,22|10,83|\n|20,5 % Arbeitnehmerbeiträge zur gesetzlichen Sozialversicherung|410,00|...........|\n|Nettoentgelt|1.393,95|...........|",
+        "Abbildungstext": "",
+        "Aufgabentext": "Entscheiden Sie, in welchem Fall Sie gegen Ihre Pflichten als Arbeitnehmer verstoßen!",
+        "Antwortalternativen": [
+          "1. Sie verwenden einen Teil Ihres Urlaubs für Renovierungsarbeiten in Ihrer Wohnung.",
+          "2. Ihnen unterläuft im hektischen Saisonbetrieb bei der Ausübung Ihrer Arbeit ein Fehler.",
+          "3. Sie arbeiten nach Arbeitsende an zwei Werktagen pro Monat ehrenamtlich im Altersheim.",
+          "4. Sie haben es versäumt, Ihren Arbeitgeber auf Meinungsverschiedenheiten unter den Kollegen bei der Urlaubsplanung hinzuweisen.",
+          "5. Sie kommen wegen der hohen Verkehrsdichte wiederholt zu spät zur Arbeit."
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 6,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Sie sind Mitarbeiter/Mitarbeiterin der Hotel Maxi GmbH. Sie beziehen bisher ein monatliches Bruttoentgelt von 2.000,00 €.\nAb November 2019 erhalten Sie eine Entgelterhöhung um 2,5 %. Dazu haben Sie folgende Aufstellung angefertigt:\n\n|Col1|Alt €|Neu (ab November 2019) €|\n|---|---|---|\n|Bruttoentgelt|2.000,00|...........|\n|Lohnsteuer|185,83|196,91|\n|Solidaritätszuschlag|10,22|10,83|\n|20,5 % Arbeitnehmerbeiträge zur gesetzlichen Sozialversicherung|410,00|...........|\n|Nettoentgelt|1.393,95|...........|",
+        "Abbildungstext": "",
+        "Aufgabentext": "Sie melden sich am Montag, den 16.12.2019 vor Dienstbeginn telefonisch krank und gehen wegen Halsschmerzen zum Arzt.\nDer Arzt schreibt Sie vom 16.12.2019 bis einschließlich Freitag, den 20.12.2019 arbeitsunfähig.\nAn welchem Tag muss Ihre Arbeitsunfähigkeitsbescheinigung nach der abgebildeten tarifvertraglichen Regelung spätestens dem Arbeitgeber\nvorliegen?",
+        "Antwortalternativen": [
+          "1. Am 16.12.2019",
+          "2. Am 17.12.2019 § 17 Entgeltzahlung in Krankheitsfällen",
+          "3. Am 18.12.2019 Bei Erkrankung, die mit Arbeitsunfähigkeit verbunden ist, haben Beschäftigte den Arbeitgeber",
+          "4. Am 19.12.2019 unverzüglich zu benachrichtigen und die Arbeitsunfähigkeit und ihre voraussichtliche Dauer durch",
+          "5. Am 20.12.2019 Vorlegung der Arbeitsunfähigkeitsbescheinigung innerhalb von drei Tagen anzuzeigen. Der Ar\nbeitgeber kann die Vorlegung eines amtsärztlichen Zeugnisses auf seine Kosten verlangen."
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 7,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "",
+        "Abbildungstext": "",
+        "Aufgabentext": "Für Ihre persönliche Haushaltsplanung haben Sie eine Einnahmen-Ausgaben-Tabelle erstellt.\nFolgende Einnahmen und Ausgaben haben Sie in den ersten 6 Monaten durchschnittlich monatlich gehabt:\n\n|Col1|Einnahmen|Ausgaben|\n|---|---|---|\n|Nettolohn und sonstige Einnahmen|2.000,00 €||\n|Miete und Mietnebenkosten||830,00 €|\n|Essen und Trinken||230,00 €|\n|Kfz-Kosten||290,00 €|\n|Sonstige Kosten||350,00 €|\n|Rücklagen für Unvorhergesehenes (Sparen)||? €|\n\n\n\nWie viel Prozent Ihrer gesamten monatlichen Einnahmen konnten Sie durchschnittlich monatlich für unvorhergesehene Ausgaben zurücklegen bzw.\nansparen?",
+        "Antwortalternativen": []
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 8,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "",
+        "Abbildungstext": "",
+        "Aufgabentext": "Ihr Kollege Bruno Neumann ist an einer schweren Grippe erkrankt. Der Arzt schreibt ihn daher für insgesamt 9 Wochen arbeitsunfähig.\nEntsprechende Arbeitsunfähigkeitsbescheinigungen liegen dem Arbeitgeber vor.\nFür wie lange maximal erhält Herr Neumann Entgeltfortzahlung vom Arbeitgeber?\nTragen Sie die Anzahl der Wochen in den Lösungsbogen ein!",
+        "Antwortalternativen": []
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 9,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "",
+        "Abbildungstext": "",
+        "Aufgabentext": "Welche 3 der nachfolgenden Personengruppen genießen in Deutschland gesetzlich einen besonderen Kündigungsschutz?",
+        "Antwortalternativen": [
+          "1. Auszubildende nach der Probezeit",
+          "2. Auszubildende in der Probezeit",
+          "3. Abteilungsleiter",
+          "4. Schwangere",
+          "5. Gewerkschaftlich organisierte Arbeitnehmer",
+          "6. Schwerbehinderte",
+          "7. Arbeitnehmer über 55 Jahre"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 10,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Jannik Plattner, geboren am 20.11.2002, begann am 01.09.2019 eine 2-jährige Berufsausbildung bei der Hotel Maxi GmbH.\nEs wurde die maximal mögliche Probezeit vereinbart.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Geben Sie an, wie viele Monate Probezeit maximal vereinbart werden dürfen!",
+        "Antwortalternativen": []
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 11,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Jannik Plattner, geboren am 20.11.2002, begann am 01.09.2019 eine 2-jährige Berufsausbildung bei der Hotel Maxi GmbH.\nEs wurde die maximal mögliche Probezeit vereinbart.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Bevor Herr Plattner die Berufsausbildung beginnen konnte, musste er sich einer ärztlichen Erstuntersuchung unterziehen.\nWelche Rechtsgrundlage schreibt dies vor?",
+        "Antwortalternativen": [
+          "1. Das Jugendschutzgesetz",
+          "2. Das Jugendarbeitsschutzgesetz",
+          "3. Das Sozialgesetzbuch",
+          "4. Das Arbeitszeitgesetz",
+          "5. Die Verordnung über die Berufsausbildung"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 12,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Jannik Plattner, geboren am 20.11.2002, begann am 01.09.2019 eine 2-jährige Berufsausbildung bei der Hotel Maxi GmbH.\nEs wurde die maximal mögliche Probezeit vereinbart.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Am Montag, den 02.12.2019 wird Herr Plattner bis 20:00 Uhr in dem Betrieb ausgebildet.\nWann darf sein Dienst am darauffolgenden Dienstag frühestens beginnen (siehe nachstehenden Auszug aus dem Gesetz!)?\nTragen Sie die Uhrzeit (Std.:Min.) des frühestmöglichen Dienstbeginns in die Kästchen auf dem Lösungsbogen ein!\n\n§ 13\nTägliche Freizeit\n\nNach Beendigung der täglichen Arbeitszeit dürfen Jugendliche nicht vor Ablauf einer ununterbrochenen Freizeit von\nmindestens 12 Stunden beschäftigt werden.\n\n§ 14\nNachtruhe\n\n(1) Jugendliche dürfen nur in der Zeit von 6 bis 20 Uhr beschäftigt werden.\n(2) Jugendliche über 16 Jahre dürfen",
+        "Antwortalternativen": [
+          "1. im Gaststätten- und Schaustellergewerbe bis 22 Uhr,",
+          "2. in mehrschichtigen Betrieben bis 23 Uhr,",
+          "3. in der Landwirtschaft ab 5 Uhr oder bis 21 Uhr,",
+          "4. in Bäckereien und Konditoreien ab 5 Uhr beschäftigt werden.\n(3) Jugendliche über 17 Jahre dürfen in Bäckereien ab 4 Uhr beschäftigt werden."
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 13,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Jannik Plattner, geboren am 20.11.2002, begann am 01.09.2019 eine 2-jährige Berufsausbildung bei der Hotel Maxi GmbH.\nEs wurde die maximal mögliche Probezeit vereinbart.",
+        "Abbildungstext": "",
+        "Aufgabentext": "Herr Plattner möchte aus der Wohnung seiner Eltern ausziehen. Seine Eltern sind dagegen.\nAn welchem Tag wird Herr Plattner voll geschäftsfähig und kann seinen Wohnsitz selbst bestimmen?\nTragen Sie das Datum (TT.MM.JJJJ) in die Kästchen auf dem Lösungsbogen ein!",
+        "Antwortalternativen": []
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 14,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "",
+        "Abbildungstext": "",
+        "Aufgabentext": "Ein deutscher Auszubildender erkundigt sich bei Ihnen nach Arbeitsmöglichkeiten im Ausland.\nPrüfen Sie, in welchem Land er die Freizügigkeit für Arbeitnehmer in der EU genießt!",
+        "Antwortalternativen": [
+          "1. Türkei",
+          "2. Albanien",
+          "3. Russland",
+          "4. Serbien",
+          "5. Österreich"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 15,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "",
+        "Abbildungstext": "",
+        "Aufgabentext": "Ordnen Sie zu, indem Sie die Kennziffern der 4 Beispiele in die Kästchen neben den 4 Oberbegriffen eintragen! Übertragen Sie anschließend Ihre\nsenkrecht angeordneten Lösungsziffern in dieser Reihenfolge von links nach rechts in den Lösungsbogen!\nBeispiele Oberbegriffe",
+        "Antwortalternativen": [
+          "1. Sie sind über den Arbeitgeber bei der Berufsgenossenschaft unfallversichert.\n\nVermögenswirksame Leistungen",
+          "2. Sie haben bei der Neustädter Versicherungs AG eine Rentenversicherung abgeschlossen.",
+          "3. Sie erhalten vom Arbeitgeber monatlich 20,00 €, die von ihm auf einen Sparvertrag überwiesen werden. Gesetzliche Vorsorge",
+          "4. Sie arbeiten an einem Tag 8 Stunden und haben als Volljährige(r) Anspruch auf 30 Minuten Pause.\n\nArbeitsschutz/Arbeitszeitgesetz\n\nPrivate Altersvorsorge"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 16,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "",
+        "Abbildungstext": "",
+        "Aufgabentext": "Herr Röhrl geht nach 28 Jahren bei der Hotel Maxi GmbH in den Ruhestand. Er hat festgestellt, dass bei der Berechnung seines Altersruhegeldes\nzwei Beschäftigungsjahre nicht berücksichtigt wurden. Da sein Einspruch abgelehnt wurde, erwägt er, die Deutsche Rentenversicherung Bund zu\nverklagen.\nGeben Sie das zuständige Gericht an!",
+        "Antwortalternativen": [
+          "1. Landgericht",
+          "2. Finanzgericht",
+          "3. Arbeitsgericht",
+          "4. Amtsgericht",
+          "5. Sozialgericht"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 17,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "",
+        "Abbildungstext": "",
+        "Aufgabentext": "Ihre Kollegin Silke Hillen ist schwanger. Der vom Arzt errechnete Entbindungstermin ist der 28.02.2020.\nWie viele Wochen vor dem errechneten Entbindungstermin kann Frau Hillen frühestens in den gesetzlichen Mutterschutz gehen?",
+        "Antwortalternativen": []
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 18,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "",
+        "Abbildungstext": "",
+        "Aufgabentext": "Das Recht zur Gründung einer Gewerkschaft und zur Mitgliedschaft in einer Gewerkschaft ist durch das Grundgesetz abgesichert.\nPrüfen Sie, welches Grundrecht in diesem Zusammenhang Anwendung findet (siehe nachstehende Auszüge aus dem Grundgesetz!)!",
+        "Antwortalternativen": [
+          "1. Art. 5 Recht der freien Meinungsäußerung\nJeder hat das Recht, seine Meinung in Wort, Schrift und Bild frei zu äußern ...",
+          "2. Art. 9 Vereinigungsfreiheit\nAlle Deutschen haben das Recht, Vereine und Gesellschaften zu bilden.",
+          "3. Art. 11 Freizügigkeit\nAlle Deutschen genießen Freizügigkeit im ganzen Bundesgebiet ...",
+          "4. Art. 12 Berufsfreiheit\nAlle Deutschen haben das Recht, Beruf, Arbeitsplatz und Ausbildungsstätte frei zu wählen ...",
+          "5. Art. 17 Petitionsrecht\nJedermann hat das Recht, sich ... schriftlich mit Bitten oder Beschwerden an die zuständigen Stellen und an die Volksvertretung zu wenden."
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 19,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "",
+        "Abbildungstext": "",
+        "Aufgabentext": "Für Ihre Branche finden zurzeit Tarifverhandlungen statt. Geben Sie an, zwischen welchen 2 Partnern die Verhandlungen stattfinden!",
+        "Antwortalternativen": [
+          "1. Arbeitgeberverbände",
+          "2. Abordnungen der Betriebe der Branche",
+          "3. Berufsgenossenschaften",
+          "4. Industrie- und Handelskammern",
+          "5. Gewerkschaften",
+          "6. Wirtschaftsministerium",
+          "7. Bundesagentur für Arbeit",
+          "8. Sozialversicherungsträger"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 20,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Sie arbeiten im Einkauf der Hotel Maxi GmbH.\nSie erhalten ein Angebot der KeramikGroßhandel GmbH.\n\nAuszug aus dem Angebot\n\n\nKeramik-Großhandel GmbH\nBlumenstraße 1 - 96049 Bamberg\n\nKeramik-Großhandel GmbH - Blumenstraße 1 - 96049 Bamberg\n\nHotel Maxi GmbH\nZeil 30\n60313 Frankfurt/Main\n\nIhre Zeichen, Ihre Nachricht vom Unsere Zeichen Telefon Bamberg\nam/ge 2. November 2019\n\nAngebot\n\nSehr geehrte Damen und Herren,\n\nwir danken für Ihre Anfrage und machen Ihnen folgendes Angebot:\n\nDie Blumenvase Marke „Primula“, Höhe 45 cm, bieten wir Ihnen bei Abnahme von 100 Stück\nzum Preis von 13,00 € + 19 % Umsatzsteuer pro Stück an.\n\nDer Rechnungsbetrag ist innerhalb von 10 Tagen nach Lieferung ohne Abzug zahlbar.\n\nDie Lieferung erfolgt frei Haus. Die Lieferzeit beträgt 3 Wochen ab Bestellung.\n\nDie Ware bleibt bis zur vollständigen Bezahlung Eigentum des Verkäufers.\nDer Gerichtsstand ist für beide Teile Bamberg. Der Erfüllungsort ist Bamberg.\n\nWir hoffen, dass unser Angebot Ihren Vorstellungen entspricht und erwarten gerne Ihren\nAuftrag.\n\nMit freundlichen Grüßen\n\nSilke Susan",
+        "Abbildungstext": "",
+        "Aufgabentext": "Sie bestellen 100 der angebotenen Vasen „Primula“ am 05.11.2019 per E-Mail zum nächstmöglichen Liefertermin.\nAn welchem Tag ist laut Angebot spätestens mit der Lieferung der Ware zu rechnen?",
+        "Antwortalternativen": [
+          "1. Am 21.11.2019 4. Am 27.11.2019",
+          "2. Am 25.11.2019 5. Am 28.11.2019",
+          "3. Am 26.11.2019"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 21,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Sie arbeiten im Einkauf der Hotel Maxi GmbH.\nSie erhalten ein Angebot der KeramikGroßhandel GmbH.\n\nAuszug aus dem Angebot\n\n\nKeramik-Großhandel GmbH\nBlumenstraße 1 - 96049 Bamberg\n\nKeramik-Großhandel GmbH - Blumenstraße 1 - 96049 Bamberg\n\nHotel Maxi GmbH\nZeil 30\n60313 Frankfurt/Main\n\nIhre Zeichen, Ihre Nachricht vom Unsere Zeichen Telefon Bamberg\nam/ge 2. November 2019\n\nAngebot\n\nSehr geehrte Damen und Herren,\n\nwir danken für Ihre Anfrage und machen Ihnen folgendes Angebot:\n\nDie Blumenvase Marke „Primula“, Höhe 45 cm, bieten wir Ihnen bei Abnahme von 100 Stück\nzum Preis von 13,00 € + 19 % Umsatzsteuer pro Stück an.\n\nDer Rechnungsbetrag ist innerhalb von 10 Tagen nach Lieferung ohne Abzug zahlbar.\n\nDie Lieferung erfolgt frei Haus. Die Lieferzeit beträgt 3 Wochen ab Bestellung.\n\nDie Ware bleibt bis zur vollständigen Bezahlung Eigentum des Verkäufers.\nDer Gerichtsstand ist für beide Teile Bamberg. Der Erfüllungsort ist Bamberg.\n\nWir hoffen, dass unser Angebot Ihren Vorstellungen entspricht und erwarten gerne Ihren\nAuftrag.\n\nMit freundlichen Grüßen\n\nSilke Susan",
+        "Abbildungstext": "",
+        "Aufgabentext": "Ermitteln Sie den Preis inklusive Umsatzsteuer pro Vase!",
+        "Antwortalternativen": []
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 22,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Sie sollen für das Betriebsbüro 4 neue graue Stühle anschaffen. Sie finden in der Tageszeitung vom 21.11.2019 die abgebildete Anzeige.\n\n### MODELL BRILLANT\n\nUnser Top Angebot:\n\nDrehstuhl BRILLANT W102010, mit\n\nT-Armlehnen höhen- und breitenver\nstellbar, Fußkreuz in Kunststoff mit\n\nTeppich- oder PVC-Rollen,\n\nStoffgruppe 1, nach Farbkarte\n\nAktionspreis\n\n299,00 €\n\nzzgl. MwSt.\n\n\nBüromöbel Fiedler KG, Dianastraße 205, 12345 Neustadt, Tel. 0324 458595, E-Mail: info@bueromoebel_fiedler.de",
+        "Abbildungstext": "",
+        "Aufgabentext": "Prüfen Sie die Anzeige auf ihre Rechtswirksamkeit!",
+        "Antwortalternativen": [
+          "1. Die Anzeige bindet den Anbieter ab Erscheinungsdatum der Anzeige für einen Monat.",
+          "2. Die Anzeige ist im rechtlichen Sinne kein Angebot, welches zur Lieferung verpflichtet.",
+          "3. Die Anzeige gilt rechtlich nur für die jeweiligen Zeitungsabonnenten.",
+          "4. Die Anzeige gilt rechtlich als Antrag zum Abschluss eines Kaufvertrages.",
+          "5. Die Anzeige bindet den Anbieter, auf Bestellung innerhalb von zwei Wochen unverzüglich zu liefern."
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 23,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "Sie sollen für das Betriebsbüro 4 neue graue Stühle anschaffen. Sie finden in der Tageszeitung vom 21.11.2019 die abgebildete Anzeige.\n\n### MODELL BRILLANT\n\nUnser Top Angebot:\n\nDrehstuhl BRILLANT W102010, mit\n\nT-Armlehnen höhen- und breitenver\nstellbar, Fußkreuz in Kunststoff mit\n\nTeppich- oder PVC-Rollen,\n\nStoffgruppe 1, nach Farbkarte\n\nAktionspreis\n\n299,00 €\n\nzzgl. MwSt.\n\n\nBüromöbel Fiedler KG, Dianastraße 205, 12345 Neustadt, Tel. 0324 458595, E-Mail: info@bueromoebel_fiedler.de",
+        "Abbildungstext": "",
+        "Aufgabentext": "Sie haben 4 Stühle in „grau“ bestellt. Bei der Anlieferung stellen Sie fest, dass einer der Stühle mit einem Polster in „sandfarben“ geliefert wurde.\nWelche Art von Mangel liegt vor (3 Antworten!)?",
+        "Antwortalternativen": [
+          "1. Rechtsmangel",
+          "2. Sachmangel",
+          "3. Offener Mangel",
+          "4. Versteckter Mangel",
+          "5. Arglistig verschwiegener Mangel",
+          "6. Mangel in der Quantität",
+          "7. Mangel in der Art (Falschlieferung)"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 24,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "",
+        "Abbildungstext": "",
+        "Aufgabentext": "Sie beurteilen unterschiedliche Rechtsgeschäfte. Stellen Sie fest, welches Rechtsgeschäft nichtig ist!",
+        "Antwortalternativen": [
+          "1. Die 14-jährige Hannah kauft von ihrem Taschengeld eine CD zum Preis von 19,80 €.",
+          "2. Der 5-jährige Max schenkt seinem gleichaltrigen Freund Paul ein Spielzeugauto.",
+          "3. Der 18-jährige Daniel kündigt sein Ausbildungsverhältnis schriftlich innerhalb der Probezeit.",
+          "4. An ihrem 18. Geburtstag kauft sich die Auszubildende Svenja ein Auto für 4.500,00 €.",
+          "5. Der 9-jährige Samuel bekommt von seiner Oma einen 50-Euro-Schein geschenkt."
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 25,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "",
+        "Abbildungstext": "",
+        "Aufgabentext": "Sie bezahlen eine Rechnung, auf der Folgendes angegeben ist:\n„Zahlbar innerhalb von 20 Tagen ohne Abzug; bei Zahlung innerhalb von 10 Tagen gewähren wir einen Nachlass von 3 %.“\nBestimmen Sie den Fachbegriff für diesen Nachlass!",
+        "Antwortalternativen": [
+          "1. Diskont 4. Skonto",
+          "2. Dividende 5. Naturalrabatt"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 26,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "",
+        "Abbildungstext": "",
+        "Aufgabentext": "Sie haben bei einem Internetversand am 21.11.2019 ein Paar Skischuhe für 159,90 € bestellt. Die Schuhe werden Ihnen am 25.11.2019 geliefert.\nAm 27.11.2019 finden Sie in einem Laden in der Innenstadt das gleiche Paar Skischuhe für 99,99 € und möchten den Kaufvertrag rückgängig\nmachen. Welche gesetzliche Widerrufsfrist ab Lieferung müssen Sie beachten?",
+        "Antwortalternativen": [
+          "1. 7 Tage",
+          "2. 14 Tage",
+          "3. 21 Tage",
+          "4. 4 Wochen",
+          "5. 6 Wochen"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 27,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "",
+        "Abbildungstext": "",
+        "Aufgabentext": "Das Renteneintrittsalter in Deutschland wird schrittweise angehoben.\nGeben Sie einen Grund dafür an!",
+        "Antwortalternativen": [
+          "1. Stabile Immobilienpreise",
+          "2. Sinkendes Durchschnittsalter",
+          "3. Steigende Lebenserwartung",
+          "4. Steigendes Durchschnittseinkommen",
+          "5. Hohe Geburtenrate"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 28,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "",
+        "Abbildungstext": "",
+        "Aufgabentext": "Am Eingang des Restaurants ist ein Preisverzeichnis anzubringen. Was muss darin enthalten sein?",
+        "Antwortalternativen": [
+          "1. Der Hinweis: Unsere Preise enthalten 7 % Umsatzsteuer.",
+          "2. Der Name des Gastwirts",
+          "3. Die Öffnungszeiten",
+          "4. Ein Auszug wesentlicher Speisen und Getränke mit Inklusivpreisen",
+          "5. Alle Speisen, die das Restaurant anbietet",
+          "6. Die Ruhetage"
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 29,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "",
+        "Abbildungstext": "",
+        "Aufgabentext": "Die Hotel Maxi GmbH möchte zum Umweltschutz beitragen.\nBei welcher Maßnahme handelt es sich um Wiederverwertung?",
+        "Antwortalternativen": [
+          "1. Das in Containern gesammelte Altglas wird eingeschmolzen und zur Herstellung neuer Flaschen verwendet.",
+          "2. Leere Batterien werden vom Elektronik-Fachhändler zurückgenommen und danach als Sondermüll gelagert.",
+          "3. Getränke mit abgelaufenem MHD (Mindesthaltbarkeitsdatum) werden zum halben Preis an die Mitarbeiter verkauft.",
+          "4. Transportpaletten werden vom Lieferer zurückgenommen und wieder eingesetzt.",
+          "5. Die leeren Milchflaschen werden von der Molkerei zurückgenommen und nach der Reinigung entsorgt."
+        ]
+      }
+    },
+    {
+      "metainformationen": {
+        "Beruf": "Fachübergreifend",
+        "Prüfungstermin": "Winter 2019",
+        "Prüfungsbereich": "Wirtschafts- und Sozialkunde",
+        "Aufgabennummer des Prüfungsbogens": 30,
+        "Aufgabentyp": "ungebundene Aufgabe",
+        "Aufgabenart": ""
+      },
+      "Aufgabe": {
+        "Situationstext": "",
+        "Abbildungstext": "",
+        "Aufgabentext": "Sie möchten den Energieverbrauch im Hotel so gering wie möglich halten.\nWählen Sie eine geeignete Maßnahme aus!",
+        "Antwortalternativen": [
+          "1. Ersatz der alten Fenster durch Fenster mit Dreifachverglasung, um die Heizkosten zu senken",
+          "2. Toilettenspülung mit Regenwasser statt mit Trinkwasser betreiben",
+          "3. Bevorzugung von saisonalen Produkten aus inländischem Freilandanbau",
+          "4. Rückgabe von leeren Batterien an den Händler",
+          "5. Verwendung von Recyclingpapier\n\nPRÜFUNGSZEIT – NICHT BESTANDTEIL DER PRÜFUNG!\nWie beurteilen Sie nach der Bearbeitung der Aufgaben die zur Verfügung stehende Prüfungszeit?",
+          "1. Sie hätte kürzer sein können.",
+          "2. Sie war angemessen."
+        ]
+      }
+    }
+  ]
+}

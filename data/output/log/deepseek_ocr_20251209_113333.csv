@@ -1,0 +1,8 @@
+pdf_path,status,output_markdown,error,num_pages,num_images,pypdf_text,pypdf_error
+data/input/pdf/219/S19FKWI.pdf,ok,data/output/text/S19FKWI.md,,7,0,data/output/text/S19FKWI.pypdf.txt,
+data/input/pdf/220/S20FKWI.pdf,ok,data/output/text/S20FKWI.md,,7,0,data/output/text/S20FKWI.pypdf.txt,
+data/input/pdf/221/S21FKWI.pdf,ok,data/output/text/S21FKWI.md,,7,0,data/output/text/S21FKWI.pypdf.txt,
+data/input/pdf/222/S22FKWI.pdf,ok,data/output/text/S22FKWI.md,,7,0,data/output/text/S22FKWI.pypdf.txt,
+data/input/pdf/419/W19FKWI.pdf,ok,data/output/text/W19FKWI.md,,7,0,data/output/text/W19FKWI.pypdf.txt,
+data/input/pdf/420/W20FKWI.pdf,ok,data/output/text/W20FKWI.md,,7,0,data/output/text/W20FKWI.pypdf.txt,
+data/input/pdf/421/W21FKWI.pdf,ok,data/output/text/W21FKWI.md,,7,0,data/output/text/W21FKWI.pypdf.txt,

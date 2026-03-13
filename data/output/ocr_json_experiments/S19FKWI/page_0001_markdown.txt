@@ -1,0 +1,125 @@
+text[[45, 68, 936, 117]]
+Bearbeiten Sie die Aufgaben, indem Sie die Kennziffern der richtigen Antworten, entsprechend den Bearbeitungshinweisen auf dem Deckblatt, in die Kästchen auf dem Lösungsbogen eintragen! Bei Offen-Antwort-Aufgaben (z. B. Rechenaufgaben) tragen Sie das Ergebnis in die Kästchen auf dem Lösungsbogen ein! 
+
+sub_title[[45, 125, 285, 140]]
+## Situation zur 1. bis 8. Aufgabe 
+
+text[[45, 141, 916, 169]]
+Sie sind Mitarbeiter/Mitarbeiterin der Hotel GmbH. Petra Schmitt beginnt am 01.08.2019 eine 2-jährige Berufsausbildung bei der Hotel GmbH. Die Ausbilderin Frau Sommer bearbeitet den Berufsausbildungsvertrag (siehe nebenstehende Abbildung!). 
+
+sub_title[[45, 183, 135, 198]]
+## 1. Aufgabe 
+
+text[[45, 200, 720, 215]]
+Was ist beim Eintragen der Ausbildungsvergütung in den Berufsausbildungsvertrag gesetzlich vorgeschrieben? 
+
+text[[50, 216, 380, 230]]
+1. Sie hängt allein vom Alter der Auszubildenden ab. 
+
+text[[50, 230, 365, 244]]
+2. Sie richtet sich nach den Empfehlungen der IHK. 
+
+text[[50, 244, 421, 258]]
+3. Sie muss mit fortschreitender Berufsausbildung ansteigen. 
+
+text[[50, 258, 568, 273]]
+4. Sie darf nicht höher sein als die im Tarifvertrag festgelegte Ausbildungsvergütung. 
+
+text[[50, 273, 444, 287]]
+5. Sie richtet sich nach dem Schulabschluss der Auszubildenden. 
+
+sub_title[[45, 303, 135, 318]]
+## 2. Aufgabe 
+
+text[[45, 320, 366, 334]]
+Die Hotel GmbH ist Mitglied im Arbeitgeberverband. 
+
+text[[45, 334, 845, 348]]
+In welchem Gesetz oder Vertrag kann sich der Personalleiter Herr Bauer über die Höhe der Ausbildungsvergütung in € informieren? 
+
+text[[50, 350, 165, 364]]
+1. Im Tarifvertrag 
+
+text[[50, 364, 344, 378]]
+2. In der Verordnung über die Berufsausbildung 
+
+text[[50, 378, 249, 392]]
+3. Im Entgeltfortzahlungsgesetz 
+
+text[[50, 392, 208, 406]]
+4. Im Handelsgesetzbuch 
+
+text[[50, 406, 207, 420]]
+5. Im Tarifvertragsgesetz 
+
+sub_title[[45, 436, 135, 451]]
+## 3. Aufgabe 
+
+text[[45, 454, 612, 468]]
+Wie viele Monate Probezeit dürfen im Berufsausbildungsvertrag maximal vereinbart werden? 
+
+sub_title[[45, 484, 135, 499]]
+## 4. Aufgabe 
+
+text[[45, 501, 571, 516]]
+Der Personalleiter Herr Bauer prüft den Vertrag noch einmal. Was muss er feststellen? 
+
+text[[50, 518, 451, 532]]
+1. Die Ausbildungszeit bei Position A muss 36 Monate betragen. 
+
+text[[50, 532, 490, 546]]
+2. Bei Position D muss die zuständige Berufsschule eingetragen werden. 
+
+text[[50, 546, 755, 561]]
+3. Die eingetragene regelmäßige tägliche Arbeitszeit stellt einen Verstoß gegen das Jugendarbeitsschutzgesetz dar. 
+
+text[[50, 561, 885, 576]]
+4. Die Sorgeberechtigten/Erziehungsberechtigten von Petra Schmitt müssen den Vertrag unterzeichnen, da Petra noch nicht volljährig ist. 
+
+text[[50, 576, 515, 590]]
+5. Die Ausbilderin Frau Sommer muss den Vertrag ebenfalls unterschreiben. 
+
+sub_title[[45, 606, 135, 621]]
+## 5. Aufgabe 
+
+text[[45, 623, 761, 638]]
+Frau Schmitt durchläuft eine duale Berufsausbildung. Geben Sie an, was „dual“ in diesem Zusammenhang bedeutet! 
+
+text[[50, 639, 350, 653]]
+1. Berufsausbildung in Betrieb und Berufsschule 
+
+text[[50, 653, 384, 668]]
+2. Berufsausbildung ausschließlich in einer Fachschule 
+
+text[[50, 668, 239, 682]]
+3. Berufsausbildung in Teilzeit 
+
+text[[50, 682, 404, 697]]
+4. Berufsausbildung mit Zwischen- und Abschlussprüfung 
+
+text[[50, 697, 435, 711]]
+5. Berufsausbildung in zwei Betrieben ohne Berufsschulbesuch 
+
+sub_title[[45, 727, 135, 742]]
+## 6. Aufgabe 
+
+text[[45, 745, 540, 759]]
+Frau Schmitt ist verpflichtet, einen Ausbildungsnachweis (Berichtsheft) zu führen. 
+
+text[[45, 759, 370, 773]]
+Geben Sie an, wozu ein Ausbildungsnachweis dient! 
+
+text[[50, 774, 710, 789]]
+1. Damit die Gewerkschaft prüfen kann, ob die tariflich vereinbarten Ausbildungszeiten eingehalten wurden 
+
+text[[50, 789, 435, 803]]
+2. Als Grundlage für die Benotung bei der Abschlussprüfung 
+
+text[[50, 803, 547, 817]]
+3. Damit wird der Ausbilder über den regelmäßigen Berufsschulbesuch informiert 
+
+text[[50, 817, 460, 831]]
+4. Zur Dokumentation der Pausenzeiten während der Arbeitszeit 
+
+text[[50, 831, 494, 845]]
+5. Um die vom Ausbilder vermittelten Ausbildungsinhalte nachzuweisen
